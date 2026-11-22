@@ -122,6 +122,8 @@
     <string>dieresiscomb.glif</string>
     <key>dollar</key>
     <string>dollar.glif</string>
+    <key>ellipsis</key>
+    <string>ellipsis.glif</string>
     <key>exclam</key>
     <string>exclam.glif</string>
     <key>exclam.full</key>
@@ -136,6 +138,10 @@
     <string>grave.glif</string>
     <key>gravecomb</key>
     <string>gravecomb.glif</string>
+    <key>guilsinglleft</key>
+    <string>guilsinglleft.glif</string>
+    <key>guilsinglright</key>
+    <string>guilsinglright.glif</string>
     <key>numbersign</key>
     <string>numbersign.glif</string>
     <key>period</key>
