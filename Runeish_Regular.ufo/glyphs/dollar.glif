@@ -9,6 +9,6 @@
       <point x="253" y="-30" type="line"/>
       <point x="243" y="753" type="line"/>
     </contour>
-    <component base="S" xScale="0.9956354543798094" xyScale="0.09332760567972648" yxScale="-0.09332760567972648" yScale="0.9956354543798094" xOffset="45" yOffset="-10"/>
+    <component base="S" xScale="1.1256582608713788" xyScale="0.0933276056797285" yxScale="-0.10551551759089597" yScale="0.9956354543798089" xOffset="44.75541318701653" yOffset="-10"/>
   </outline>
 </glyph>
