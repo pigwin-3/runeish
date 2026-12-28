@@ -2,6 +2,9 @@
 <glyph name="g" format="2">
   <advance width="421"/>
   <unicode hex="0067"/>
+  <anchor x="198" y="0" name="bottom"/>
+  <anchor x="375" y="0" name="ogonek"/>
+  <anchor x="198" y="510" name="top"/>
   <outline>
     <contour>
       <point x="366" y="126" type="move" identifier="xfWwY2hLvx"/>
