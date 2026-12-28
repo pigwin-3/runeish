@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="w" format="2">
+  <advance width="500"/>
+  <unicode hex="0077"/>
+  <outline>
+    <contour>
+      <point x="61" y="530" type="move"/>
+      <point x="215" y="67" type="line"/>
+      <point x="362" y="520" type="line"/>
+    </contour>
+    <contour>
+      <point x="61" y="530" type="move"/>
+      <point x="215" y="67" type="line"/>
+      <point x="362" y="520" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>xyz.fontra.glyph.source.customData</key>
+      <dict>
+        <key>xyz.dg4.stroke</key>
+        <dict>
+          <key>defaults</key>
+          <dict>
+            <key>cap</key>
+            <string>butt</string>
+            <key>width</key>
+            <integer>69</integer>
+          </dict>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>
