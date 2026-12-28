@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="c" format="2">
+  <advance width="481"/>
+  <unicode hex="0063"/>
+  <anchor x="276" y="0" name="bottom"/>
+  <anchor x="450" y="0" name="ogonek"/>
+  <anchor x="258" y="576" name="top"/>
+  <outline>
+    <contour>
+      <point x="450" y="465" type="move" identifier="o1HxMK8hha"/>
+      <point x="264" y="508" type="line"/>
+      <point x="101" y="406" type="line"/>
+      <point x="114" y="150" type="line"/>
+      <point x="269" y="14" type="line"/>
+      <point x="447" y="79" type="line" identifier="wv26sfOrrU"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>xyz.fontra.glyph.source.customData</key>
+      <dict>
+        <key>xyz.dg4.stroke</key>
+        <dict>
+          <key>defaults</key>
+          <dict>
+            <key>width</key>
+            <integer>42</integer>
+          </dict>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

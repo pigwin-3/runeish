@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="o" format="2">
+  <advance width="388"/>
+  <unicode hex="006F"/>
+  <outline>
+    <contour>
+      <point x="65" y="267" type="line" identifier="wv9UcGRup6"/>
+      <point x="214" y="491" type="line" identifier="5NGjd2K1kR"/>
+      <point x="379" y="262" type="line" identifier="vyW8bA2nuk"/>
+      <point x="243" y="27" type="line" identifier="clhyDeaXel"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>xyz.fontra.glyph.source.customData</key>
+      <dict>
+        <key>xyz.dg4.stroke</key>
+        <dict>
+          <key>defaults</key>
+          <dict>
+            <key>width</key>
+            <integer>42</integer>
+          </dict>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

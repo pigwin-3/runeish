@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="i" format="2">
+  <advance width="153"/>
+  <unicode hex="0069"/>
+  <anchor x="101" y="0" name="bottom"/>
+  <anchor x="132" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="99" y="532" type="move"/>
+      <point x="99" y="1" type="line"/>
+    </contour>
+    <contour>
+      <point x="88" y="654" type="move"/>
+      <point x="123" y="681" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>xyz.fontra.glyph.source.customData</key>
+      <dict>
+        <key>xyz.dg4.stroke</key>
+        <dict>
+          <key>defaults</key>
+          <dict>
+            <key>width</key>
+            <integer>42</integer>
+          </dict>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>
