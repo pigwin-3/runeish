@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="c" format="2">
+  <advance width="481"/>
+  <unicode hex="0063"/>
+  <outline>
+    <contour>
+      <point x="450" y="465" type="move" identifier="o1HxMK8hha"/>
+      <point x="286" y="527" type="line"/>
+      <point x="101" y="406" type="line"/>
+      <point x="114" y="150" type="line"/>
+      <point x="269" y="14" type="line"/>
+      <point x="447" y="79" type="line" identifier="wv26sfOrrU"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>xyz.fontra.glyph.source.customData</key>
+      <dict>
+        <key>xyz.dg4.stroke</key>
+        <dict>
+          <key>defaults</key>
+          <dict>
+            <key>cap</key>
+            <string>butt</string>
+            <key>width</key>
+            <integer>69</integer>
+          </dict>
+          <key>points</key>
+          <dict>
+            <key>o1HxMK8hha</key>
+            <dict>
+              <key>width</key>
+              <real>50.85</real>
+            </dict>
+            <key>wv26sfOrrU</key>
+            <dict>
+              <key>width</key>
+              <real>40.03</real>
+            </dict>
+          </dict>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>
