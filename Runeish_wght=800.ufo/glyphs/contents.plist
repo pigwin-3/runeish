@@ -20,6 +20,10 @@
     <string>U_dieresisgrave.glif</string>
     <key>Ugrave</key>
     <string>U_grave.glif</string>
+    <key>a</key>
+    <string>a.glif</string>
+    <key>b</key>
+    <string>b.glif</string>
     <key>gravecomb</key>
     <string>gravecomb.glif</string>
     <key>period</key>
