@@ -1,18 +1,18 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="g" format="2">
-  <advance width="500"/>
+  <advance width="421"/>
   <unicode hex="0067"/>
   <outline>
     <contour>
-      <point x="445" y="126" type="move" identifier="xfWwY2hLvx"/>
-      <point x="274" y="17" type="line"/>
-      <point x="99" y="253" type="line"/>
-      <point x="257" y="509" type="line"/>
-      <point x="454" y="467" type="line"/>
-      <point x="452" y="3" type="line"/>
-      <point x="385" y="-159" type="line"/>
-      <point x="235" y="-167" type="line"/>
-      <point x="124" y="-97" type="line" identifier="0bBvuDxHhb"/>
+      <point x="366" y="126" type="move" identifier="xfWwY2hLvx"/>
+      <point x="195" y="17" type="line"/>
+      <point x="20" y="253" type="line"/>
+      <point x="178" y="509" type="line"/>
+      <point x="375" y="467" type="line"/>
+      <point x="373" y="3" type="line"/>
+      <point x="306" y="-159" type="line"/>
+      <point x="156" y="-167" type="line"/>
+      <point x="45" y="-97" type="line" identifier="0bBvuDxHhb"/>
     </contour>
   </outline>
   <lib>

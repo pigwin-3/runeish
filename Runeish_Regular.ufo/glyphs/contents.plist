@@ -156,6 +156,16 @@
     <string>guilsinglleft.glif</string>
     <key>guilsinglright</key>
     <string>guilsinglright.glif</string>
+    <key>h</key>
+    <string>h.glif</string>
+    <key>i</key>
+    <string>i.glif</string>
+    <key>j</key>
+    <string>j.glif</string>
+    <key>k</key>
+    <string>k.glif</string>
+    <key>l</key>
+    <string>l.glif</string>
     <key>numbersign</key>
     <string>numbersign.glif</string>
     <key>period</key>
