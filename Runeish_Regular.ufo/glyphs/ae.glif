@@ -1,26 +1,26 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="ae" format="2">
-  <advance width="722"/>
+  <advance width="660"/>
   <unicode hex="00E6"/>
   <outline>
     <contour>
-      <point x="377" y="118" type="line" identifier="F1y4EnXYFr"/>
-      <point x="278" y="33" type="line" identifier="lKa5RXUCMv"/>
-      <point x="139" y="46" type="line" identifier="4K0zjZCdNC"/>
-      <point x="55" y="271" type="line" identifier="GOJYOkYEwt"/>
-      <point x="130" y="478" type="line" identifier="t503O5Lt6w"/>
-      <point x="324" y="491" type="line" identifier="IjXK3du2NI"/>
+      <point x="89" y="387" type="move"/>
+      <point x="213" y="509" type="line"/>
+      <point x="330" y="425" type="line"/>
+      <point x="326" y="96" type="line"/>
+      <point x="191" y="19" type="line"/>
+      <point x="68" y="128" type="line"/>
+      <point x="162" y="270" type="line"/>
+      <point x="609" y="273" type="line"/>
+      <point x="525" y="494" type="line"/>
+      <point x="418" y="480" type="line"/>
+      <point x="330" y="424" type="line"/>
     </contour>
     <contour>
-      <point x="431" y="289" type="move"/>
-      <point x="594" y="286" type="line"/>
-      <point x="465" y="481" type="line"/>
-      <point x="335" y="400" type="line"/>
-    </contour>
-    <contour>
-      <point x="609" y="97" type="move"/>
-      <point x="521" y="24" type="line"/>
-      <point x="386" y="107" type="line"/>
+      <point x="607" y="69" type="move"/>
+      <point x="511" y="14" type="line"/>
+      <point x="385" y="57" type="line"/>
+      <point x="327" y="159" type="line"/>
     </contour>
   </outline>
   <lib>
