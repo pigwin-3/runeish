@@ -20,6 +20,8 @@
     <string>E_dieresis.glif</string>
     <key>F</key>
     <string>F_.glif</string>
+    <key>G</key>
+    <string>G_.glif</string>
     <key>H</key>
     <string>H_.glif</string>
     <key>Hbar</key>
@@ -132,6 +134,8 @@
     <string>w.glif</string>
     <key>x</key>
     <string>x.glif</string>
+    <key>y</key>
+    <string>y.glif</string>
     <key>z</key>
     <string>z.glif</string>
   </dict>

@@ -3,5 +3,30 @@
   <advance width="500"/>
   <unicode hex="0079"/>
   <outline>
+    <contour>
+      <point x="419" y="527" type="move"/>
+      <point x="158" y="-213" type="line"/>
+    </contour>
+    <contour>
+      <point x="57" y="516" type="move"/>
+      <point x="240" y="23" type="line"/>
+    </contour>
   </outline>
+  <lib>
+    <dict>
+      <key>xyz.fontra.glyph.source.customData</key>
+      <dict>
+        <key>xyz.dg4.stroke</key>
+        <dict>
+          <key>defaults</key>
+          <dict>
+            <key>cap</key>
+            <string>butt</string>
+            <key>width</key>
+            <integer>69</integer>
+          </dict>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
 </glyph>
