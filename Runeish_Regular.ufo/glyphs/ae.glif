@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ae" format="2">
+  <advance width="722"/>
+  <unicode hex="00E6"/>
+  <outline>
+    <contour>
+      <point x="395" y="118" type="move" identifier="F1y4EnXYFr"/>
+      <point x="278" y="33" type="line" identifier="lKa5RXUCMv"/>
+      <point x="139" y="31" type="line" identifier="4K0zjZCdNC"/>
+      <point x="43" y="271" type="line" identifier="GOJYOkYEwt"/>
+      <point x="130" y="505" type="line" identifier="t503O5Lt6w"/>
+      <point x="337" y="526" type="line" identifier="IjXK3du2NI"/>
+      <point x="387" y="179" type="line" identifier="8YYDbx3UBx"/>
+      <point x="414" y="0" type="line" identifier="RZqA4RCdnN"/>
+    </contour>
+    <contour>
+      <point x="419" y="283" type="move"/>
+      <point x="678" y="280" type="line"/>
+      <point x="646" y="422" type="line"/>
+      <point x="544" y="528" type="line"/>
+      <point x="349" y="450" type="line"/>
+      <point x="367" y="323" type="line"/>
+      <point x="395" y="151" type="line"/>
+      <point x="560" y="26" type="line"/>
+      <point x="724" y="114" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>xyz.fontra.glyph.source.customData</key>
+      <dict>
+        <key>xyz.dg4.stroke</key>
+        <dict>
+          <key>defaults</key>
+          <dict>
+            <key>cap</key>
+            <string>butt</string>
+            <key>width</key>
+            <integer>69</integer>
+          </dict>
+          <key>points</key>
+          <dict>
+            <key>4K0zjZCdNC</key>
+            <dict>
+              <key>width</key>
+              <real>73.65</real>
+            </dict>
+            <key>8YYDbx3UBx</key>
+            <dict>
+              <key>width</key>
+              <real>68.51</real>
+            </dict>
+            <key>F1y4EnXYFr</key>
+            <dict>
+              <key>width</key>
+              <real>54.25</real>
+            </dict>
+            <key>GOJYOkYEwt</key>
+            <dict>
+              <key>width</key>
+              <real>61.57</real>
+            </dict>
+            <key>IjXK3du2NI</key>
+            <dict>
+              <key>width</key>
+              <real>64.55</real>
+            </dict>
+            <key>RZqA4RCdnN</key>
+            <dict>
+              <key>width</key>
+              <real>40.78</real>
+            </dict>
+            <key>lKa5RXUCMv</key>
+            <dict>
+              <key>width</key>
+              <real>73.65</real>
+            </dict>
+            <key>t503O5Lt6w</key>
+            <dict>
+              <key>width</key>
+              <real>69.78</real>
+            </dict>
+          </dict>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>
