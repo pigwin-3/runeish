@@ -4,6 +4,10 @@
   <dict>
     <key>AE</key>
     <string>A_E_.glif</string>
+    <key>C</key>
+    <string>C_.glif</string>
+    <key>D</key>
+    <string>D_.glif</string>
     <key>E</key>
     <string>E_.glif</string>
     <key>Edieresis</key>
