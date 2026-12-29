@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="B" format="2">
-  <advance width="420"/>
+  <advance width="474"/>
   <unicode hex="0042"/>
   <outline>
     <contour>
@@ -8,19 +8,19 @@
       <point x="185" y="714" type="line"/>
       <point x="471" y="512" type="line"/>
       <point x="288" y="371" type="line"/>
-      <point x="477" y="183" type="line"/>
+      <point x="464" y="183" type="line"/>
       <point x="185" y="0" type="line"/>
       <point x="64" y="25" type="line"/>
     </contour>
     <contour>
-      <point x="185" y="132" type="line"/>
-      <point x="312" y="201" type="line"/>
-      <point x="185" y="313" type="line"/>
+      <point x="185" y="142" type="line"/>
+      <point x="285" y="204" type="line"/>
+      <point x="185" y="304" type="line"/>
     </contour>
     <contour>
-      <point x="183" y="406" type="line"/>
-      <point x="303" y="509" type="line"/>
-      <point x="183" y="605" type="line"/>
+      <point x="183" y="445" type="line"/>
+      <point x="281" y="509" type="line"/>
+      <point x="183" y="581" type="line"/>
     </contour>
   </outline>
 </glyph>
