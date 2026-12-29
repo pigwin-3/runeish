@@ -4,13 +4,93 @@
   <unicode hex="00F8"/>
   <outline>
     <contour>
-      <point x="368" y="479" type="move"/>
-      <point x="80" y="55" type="line"/>
+      <point x="339" y="498" type="line"/>
+      <point x="51" y="74" type="line"/>
+      <point x="109" y="36" type="line"/>
+      <point x="397" y="460" type="line"/>
     </contour>
     <component base="o"/>
   </outline>
   <lib>
     <dict>
+      <key>xyz.fontra.customData</key>
+      <dict>
+        <key>xyz.dg4.stroke.built</key>
+        <dict>
+          <key>5e77723e</key>
+          <dict>
+            <key>contours</key>
+            <array>
+              <dict>
+                <key>isClosed</key>
+                <false/>
+                <key>points</key>
+                <array>
+                  <dict>
+                    <key>x</key>
+                    <integer>368</integer>
+                    <key>y</key>
+                    <integer>479</integer>
+                  </dict>
+                  <dict>
+                    <key>x</key>
+                    <integer>80</integer>
+                    <key>y</key>
+                    <integer>55</integer>
+                  </dict>
+                </array>
+              </dict>
+            </array>
+            <key>outlines</key>
+            <dict>
+              <key>count</key>
+              <integer>1</integer>
+              <key>shape</key>
+              <string>4122fa2b</string>
+              <key>x</key>
+              <integer>339</integer>
+              <key>y</key>
+              <integer>498</integer>
+            </dict>
+          </dict>
+          <key>::fontra001</key>
+          <dict>
+            <key>contours</key>
+            <array>
+              <dict>
+                <key>isClosed</key>
+                <false/>
+                <key>points</key>
+                <array>
+                  <dict>
+                    <key>x</key>
+                    <integer>368</integer>
+                    <key>y</key>
+                    <integer>479</integer>
+                  </dict>
+                  <dict>
+                    <key>x</key>
+                    <integer>80</integer>
+                    <key>y</key>
+                    <integer>55</integer>
+                  </dict>
+                </array>
+              </dict>
+            </array>
+            <key>outlines</key>
+            <dict>
+              <key>count</key>
+              <integer>1</integer>
+              <key>shape</key>
+              <string>f75fc67a</string>
+              <key>x</key>
+              <integer>351</integer>
+              <key>y</key>
+              <integer>491</integer>
+            </dict>
+          </dict>
+        </dict>
+      </dict>
       <key>xyz.fontra.glyph.source.customData</key>
       <dict>
         <key>xyz.dg4.stroke</key>
