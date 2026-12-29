@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hbar" format="2">
+  <advance width="500"/>
+  <unicode hex="0127"/>
+  <outline>
+    <component base="h"/>
+    <component base="I" xScale="0.005461272723374033" xyScale="-0.9590439658232467" yxScale="0.4703996078253419" yScale="0.01113436440833904" xOffset="-5.085708302754432" yOffset="777"/>
+  </outline>
+</glyph>

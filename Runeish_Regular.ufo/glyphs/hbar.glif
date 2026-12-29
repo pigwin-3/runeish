@@ -3,5 +3,7 @@
   <advance width="500"/>
   <unicode hex="0127"/>
   <outline>
+    <component base="h"/>
+    <component base="I" xScale="0.004980126795408222" xyScale="-0.9590439658232467" yxScale="0.428956730443791" yScale="0.01113436440833918" xOffset="-5.140439385960407" yOffset="777"/>
   </outline>
 </glyph>
