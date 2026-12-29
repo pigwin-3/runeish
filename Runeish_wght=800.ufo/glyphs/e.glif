@@ -4,12 +4,12 @@
   <unicode hex="0065"/>
   <anchor x="240" y="0" name="bottom"/>
   <anchor x="428" y="0" name="ogonek"/>
-  <anchor x="255" y="553" name="top"/>
+  <anchor x="250" y="669" name="top"/>
   <outline>
     <contour>
       <point x="82" y="212" type="line"/>
       <point x="517" y="207" type="line"/>
-      <point x="253" y="647" type="line"/>
+      <point x="253" y="615" type="line"/>
       <point x="-20" y="287" type="line"/>
       <point x="162" y="-26" type="line"/>
       <point x="435" y="6" type="line"/>
