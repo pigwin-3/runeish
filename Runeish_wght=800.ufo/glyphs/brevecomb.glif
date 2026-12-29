@@ -1,6 +1,44 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="brevecomb" format="2">
   <unicode hex="0306"/>
+  <anchor x="22" y="534" name="_top"/>
   <outline>
+    <contour>
+      <point x="-128" y="693" type="line"/>
+      <point x="-101" y="612" type="line"/>
+      <point x="-34" y="556" type="line"/>
+      <point x="52" y="556" type="line"/>
+      <point x="118" y="582" type="line"/>
+      <point x="171" y="689" type="line"/>
+      <point x="53" y="708" type="line"/>
+      <point x="36" y="678" type="line"/>
+      <point x="30" y="669" type="line"/>
+      <point x="-4" y="669" type="line"/>
+      <point x="-8" y="679" type="line"/>
+      <point x="-15" y="696" type="line"/>
+    </contour>
   </outline>
+  <lib>
+    <dict>
+      <key>xyz.fontra.glyph.source.customData</key>
+      <dict>
+        <key>xyz.dg4.stroke</key>
+        <dict>
+          <key>defaults</key>
+          <dict>
+            <key>width</key>
+            <integer>120</integer>
+          </dict>
+          <key>points</key>
+          <dict>
+            <key>WkaQWH54cs</key>
+            <dict>
+              <key>width</key>
+              <integer>120</integer>
+            </dict>
+          </dict>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
 </glyph>

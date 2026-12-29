@@ -1,6 +1,64 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="brevecomb" format="2">
   <unicode hex="0306"/>
+  <anchor x="16" y="596" name="_top"/>
   <outline>
+    <contour>
+      <point x="-90" y="669" type="line"/>
+      <point x="-73" y="623" type="line"/>
+      <point x="-24" y="596" type="line"/>
+      <point x="45" y="596" type="line"/>
+      <point x="91" y="614" type="line"/>
+      <point x="122" y="668" type="line"/>
+      <point x="88" y="688" type="line"/>
+      <point x="63" y="646" type="line"/>
+      <point x="37" y="636" type="line"/>
+      <point x="-14" y="636" type="line"/>
+      <point x="-41" y="651" type="line"/>
+      <point x="-52" y="683" type="line"/>
+    </contour>
   </outline>
+  <lib>
+    <dict>
+      <key>xyz.fontra.glyph.source.customData</key>
+      <dict>
+        <key>xyz.dg4.stroke</key>
+        <dict>
+          <key>points</key>
+          <dict>
+            <key>SMJv1HCmc2</key>
+            <dict>
+              <key>width</key>
+              <integer>40</integer>
+            </dict>
+            <key>T4v6Iodk7n</key>
+            <dict>
+              <key>width</key>
+              <integer>40</integer>
+            </dict>
+            <key>ZWx9L3WH22</key>
+            <dict>
+              <key>width</key>
+              <integer>40</integer>
+            </dict>
+            <key>aF3FUHwEoF</key>
+            <dict>
+              <key>width</key>
+              <integer>40</integer>
+            </dict>
+            <key>hxjphB4u2b</key>
+            <dict>
+              <key>width</key>
+              <integer>40</integer>
+            </dict>
+            <key>kRHdlkb0Yv</key>
+            <dict>
+              <key>width</key>
+              <integer>40</integer>
+            </dict>
+          </dict>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
 </glyph>
