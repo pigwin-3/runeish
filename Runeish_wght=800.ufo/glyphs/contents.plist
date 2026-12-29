@@ -38,6 +38,12 @@
     <string>O_grave.glif</string>
     <key>P</key>
     <string>P_.glif</string>
+    <key>Q</key>
+    <string>Q_.glif</string>
+    <key>R</key>
+    <string>R_.glif</string>
+    <key>S</key>
+    <string>S_.glif</string>
     <key>Thorn</key>
     <string>T_horn.glif</string>
     <key>Udieresisgrave</key>
