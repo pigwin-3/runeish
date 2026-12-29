@@ -4,120 +4,14 @@
   <unicode hex="007A"/>
   <outline>
     <contour>
-      <point x="53" y="450" type="line"/>
-      <point x="274" y="453" type="line"/>
-      <point x="40" y="0" type="line"/>
-      <point x="399" y="-1" type="line"/>
-      <point x="399" y="79" type="line"/>
-      <point x="172" y="80" type="line"/>
-      <point x="406" y="535" type="line"/>
-      <point x="51" y="530" type="line"/>
+      <point x="52" y="490" type="move"/>
+      <point x="340" y="494" type="line"/>
+      <point x="106" y="40" type="line"/>
+      <point x="399" y="39" type="line"/>
     </contour>
   </outline>
   <lib>
     <dict>
-      <key>xyz.fontra.customData</key>
-      <dict>
-        <key>xyz.dg4.stroke.built</key>
-        <dict>
-          <key>5e77723e</key>
-          <dict>
-            <key>contours</key>
-            <array>
-              <dict>
-                <key>isClosed</key>
-                <false/>
-                <key>points</key>
-                <array>
-                  <dict>
-                    <key>x</key>
-                    <integer>52</integer>
-                    <key>y</key>
-                    <integer>490</integer>
-                  </dict>
-                  <dict>
-                    <key>x</key>
-                    <integer>340</integer>
-                    <key>y</key>
-                    <integer>494</integer>
-                  </dict>
-                  <dict>
-                    <key>x</key>
-                    <integer>106</integer>
-                    <key>y</key>
-                    <integer>40</integer>
-                  </dict>
-                  <dict>
-                    <key>x</key>
-                    <integer>399</integer>
-                    <key>y</key>
-                    <integer>39</integer>
-                  </dict>
-                </array>
-              </dict>
-            </array>
-            <key>outlines</key>
-            <dict>
-              <key>count</key>
-              <integer>1</integer>
-              <key>shape</key>
-              <string>2e488788</string>
-              <key>x</key>
-              <integer>53</integer>
-              <key>y</key>
-              <integer>450</integer>
-            </dict>
-          </dict>
-          <key>::fontra001</key>
-          <dict>
-            <key>contours</key>
-            <array>
-              <dict>
-                <key>isClosed</key>
-                <false/>
-                <key>points</key>
-                <array>
-                  <dict>
-                    <key>x</key>
-                    <integer>52</integer>
-                    <key>y</key>
-                    <integer>490</integer>
-                  </dict>
-                  <dict>
-                    <key>x</key>
-                    <integer>340</integer>
-                    <key>y</key>
-                    <integer>494</integer>
-                  </dict>
-                  <dict>
-                    <key>x</key>
-                    <integer>106</integer>
-                    <key>y</key>
-                    <integer>40</integer>
-                  </dict>
-                  <dict>
-                    <key>x</key>
-                    <integer>399</integer>
-                    <key>y</key>
-                    <integer>39</integer>
-                  </dict>
-                </array>
-              </dict>
-            </array>
-            <key>outlines</key>
-            <dict>
-              <key>count</key>
-              <integer>1</integer>
-              <key>shape</key>
-              <string>accab6f7</string>
-              <key>x</key>
-              <integer>52</integer>
-              <key>y</key>
-              <integer>469</integer>
-            </dict>
-          </dict>
-        </dict>
-      </dict>
       <key>xyz.fontra.glyph.source.customData</key>
       <dict>
         <key>xyz.dg4.stroke</key>
