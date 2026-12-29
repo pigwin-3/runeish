@@ -2,6 +2,9 @@
 <glyph name="s" format="2">
   <advance width="399"/>
   <unicode hex="0073"/>
+  <anchor x="225" y="0" name="bottom"/>
+  <anchor x="393" y="0" name="ogonek"/>
+  <anchor x="225" y="510" name="top"/>
   <outline>
     <contour>
       <point x="321" y="541" type="line"/>

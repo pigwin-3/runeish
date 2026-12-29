@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="macroncomb" format="2">
+  <advance width="1"/>
+  <unicode hex="0304"/>
+  <anchor x="0" y="667" name="_top"/>
+  <outline>
+    <contour>
+      <point x="-133" y="703" type="line"/>
+      <point x="-121" y="670" type="line"/>
+      <point x="133" y="670" type="line"/>
+      <point x="121" y="703" type="line"/>
+    </contour>
+  </outline>
+</glyph>

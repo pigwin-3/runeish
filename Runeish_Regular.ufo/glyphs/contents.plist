@@ -118,22 +118,32 @@
     <string>asterisk.glif</string>
     <key>b</key>
     <string>b.glif</string>
+    <key>brevecomb</key>
+    <string>brevecomb.glif</string>
     <key>bullet</key>
     <string>bullet.glif</string>
     <key>c</key>
     <string>c.glif</string>
+    <key>caroncomb</key>
+    <string>caroncomb.glif</string>
     <key>caroncomb.alt</key>
     <string>caroncomb.alt.glif</string>
+    <key>cedillacomb</key>
+    <string>cedillacomb.glif</string>
     <key>circumflexcomb</key>
     <string>circumflexcomb.glif</string>
     <key>comma</key>
     <string>comma.glif</string>
+    <key>commaaccentcomb</key>
+    <string>commaaccentcomb.glif</string>
     <key>d</key>
     <string>d.glif</string>
     <key>dieresiscomb</key>
     <string>dieresiscomb.glif</string>
     <key>dollar</key>
     <string>dollar.glif</string>
+    <key>dotaccentcomb</key>
+    <string>dotaccentcomb.glif</string>
     <key>e</key>
     <string>e.glif</string>
     <key>ellipsis</key>
@@ -164,22 +174,32 @@
     <string>h.glif</string>
     <key>hbar</key>
     <string>hbar.glif</string>
+    <key>hungarumlautcomb</key>
+    <string>hungarumlautcomb.glif</string>
     <key>i</key>
     <string>i.glif</string>
+    <key>idotless</key>
+    <string>idotless.glif</string>
     <key>j</key>
     <string>j.glif</string>
+    <key>jdotless</key>
+    <string>jdotless.glif</string>
     <key>k</key>
     <string>k.glif</string>
     <key>l</key>
     <string>l.glif</string>
     <key>m</key>
     <string>m.glif</string>
+    <key>macroncomb</key>
+    <string>macroncomb.glif</string>
     <key>n</key>
     <string>n.glif</string>
     <key>numbersign</key>
     <string>numbersign.glif</string>
     <key>o</key>
     <string>o.glif</string>
+    <key>ogonekcomb</key>
+    <string>ogonekcomb.glif</string>
     <key>oslash</key>
     <string>oslash.glif</string>
     <key>p</key>
