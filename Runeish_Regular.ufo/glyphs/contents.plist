@@ -2,6 +2,8 @@
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
   <dict>
+    <key>.notdef</key>
+    <string>_notdef.glif</string>
     <key>A</key>
     <string>A_.glif</string>
     <key>AE</key>
@@ -236,6 +238,8 @@
     <string>breve.glif</string>
     <key>brevecomb</key>
     <string>brevecomb.glif</string>
+    <key>bullet</key>
+    <string>bullet.glif</string>
     <key>c</key>
     <string>c.glif</string>
     <key>cacute</key>
@@ -244,6 +248,8 @@
     <string>caron.glif</string>
     <key>caroncomb</key>
     <string>caroncomb.glif</string>
+    <key>caroncomb.alt</key>
+    <string>caroncomb.alt.glif</string>
     <key>ccaron</key>
     <string>ccaron.glif</string>
     <key>cdotaccent</key>
@@ -288,16 +294,24 @@
     <string>edotaccent.glif</string>
     <key>egrave</key>
     <string>egrave.glif</string>
+    <key>ellipsis</key>
+    <string>ellipsis.glif</string>
     <key>emacron</key>
     <string>emacron.glif</string>
-    <key>emdash</key>
-    <string>emdash.glif</string>
-    <key>endash</key>
-    <string>endash.glif</string>
     <key>eogonek</key>
     <string>eogonek.glif</string>
+    <key>euro</key>
+    <string>euro.glif</string>
     <key>exclam</key>
     <string>exclam.glif</string>
+    <key>exclam.full</key>
+    <string>exclam.full.glif</string>
+    <key>exclam.vert</key>
+    <string>exclam.vert.glif</string>
+    <key>exclamdouble</key>
+    <string>exclamdouble.glif</string>
+    <key>exclamsmall</key>
+    <string>exclamsmall.glif</string>
     <key>f</key>
     <string>f.glif</string>
     <key>g</key>
@@ -310,6 +324,10 @@
     <string>grave.glif</string>
     <key>gravecomb</key>
     <string>gravecomb.glif</string>
+    <key>guilsinglleft</key>
+    <string>guilsinglleft.glif</string>
+    <key>guilsinglright</key>
+    <string>guilsinglright.glif</string>
     <key>h</key>
     <string>h.glif</string>
     <key>hbar</key>
@@ -340,8 +358,6 @@
     <string>macron.glif</string>
     <key>macroncomb</key>
     <string>macroncomb.glif</string>
-    <key>minus</key>
-    <string>minus.glif</string>
     <key>n</key>
     <string>n.glif</string>
     <key>nacute</key>
@@ -378,8 +394,6 @@
     <string>period.glif</string>
     <key>periodcentered</key>
     <string>periodcentered.glif</string>
-    <key>periodcentered.loclCAT</key>
-    <string>periodcentered.loclC_A_T_.glif</string>
     <key>periodcentered.loclCAT.case</key>
     <string>periodcentered.loclC_A_T_.case.glif</string>
     <key>q</key>

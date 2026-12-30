@@ -1,8 +1,0 @@
-<?xml version='1.0' encoding='UTF-8'?>
-<glyph name="endash" format="2">
-  <advance width="593"/>
-  <unicode hex="2013"/>
-  <outline>
-    <component base="minus" xScale="1.2069364586921132" xOffset="-16.328837412344065"/>
-  </outline>
-</glyph>

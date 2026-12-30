@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="euro" format="2">
+  <advance width="506"/>
+  <unicode hex="20AC"/>
+  <outline>
+    <contour>
+      <point x="505" y="686" type="move"/>
+      <point x="336" y="707" type="line"/>
+      <point x="196" y="614" type="line"/>
+      <point x="152" y="486" type="line"/>
+      <point x="149" y="200" type="line"/>
+      <point x="199" y="81" type="line"/>
+      <point x="303" y="5" type="line"/>
+      <point x="502" y="13" type="line"/>
+    </contour>
+    <contour>
+      <point x="47" y="424" type="move"/>
+      <point x="391" y="418" type="line"/>
+    </contour>
+    <contour>
+      <point x="389" y="300" type="move"/>
+      <point x="45" y="299" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>xyz.fontra.glyph.source.customData</key>
+      <dict>
+        <key>xyz.dg4.stroke</key>
+        <dict>
+          <key>defaults</key>
+          <dict>
+            <key>width</key>
+            <integer>42</integer>
+          </dict>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>
