@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="underscore" format="2">
+  <advance width="442"/>
+  <unicode hex="005F"/>
+  <outline>
+    <contour>
+      <point x="-3" y="-61" type="move" identifier="6B4V4vzTxN"/>
+      <point x="442" y="-56" type="line" identifier="HZXGv8Ue7Z"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>xyz.fontra.glyph.source.customData</key>
+      <dict>
+        <key>xyz.dg4.stroke</key>
+        <dict>
+          <key>defaults</key>
+          <dict>
+            <key>width</key>
+            <integer>120</integer>
+          </dict>
+          <key>points</key>
+          <dict>
+            <key>6B4V4vzTxN</key>
+            <dict>
+              <key>width</key>
+              <real>109.53</real>
+            </dict>
+            <key>HZXGv8Ue7Z</key>
+            <dict>
+              <key>width</key>
+              <real>106.99</real>
+            </dict>
+          </dict>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>
