@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="quotedblright" format="2">
+  <advance width="500"/>
+  <unicode hex="201D"/>
+  <outline>
+    <component base="quotedblleft" xScale="-0.9999873856360723" xyScale="-0.005022804867090196" yxScale="0.005022804867090199" yScale="-0.9999873856360727" xOffset="366" yOffset="1275"/>
+  </outline>
+</glyph>

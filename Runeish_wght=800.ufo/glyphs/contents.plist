@@ -230,8 +230,6 @@
     <string>cdotaccent.glif</string>
     <key>cedilla</key>
     <string>cedilla.glif</string>
-    <key>cedillacomb</key>
-    <string>cedillacomb.glif</string>
     <key>circumflex</key>
     <string>circumflex.glif</string>
     <key>colon</key>
@@ -368,8 +366,12 @@
     <string>periodcentered.loclC_A_T_.case.glif</string>
     <key>q</key>
     <string>q.glif</string>
+    <key>quotedblbase</key>
+    <string>quotedblbase.glif</string>
     <key>quotedblleft</key>
     <string>quotedblleft.glif</string>
+    <key>quotedblright</key>
+    <string>quotedblright.glif</string>
     <key>quoteleft</key>
     <string>quoteleft.glif</string>
     <key>quoteright</key>
