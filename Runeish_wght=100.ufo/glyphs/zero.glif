@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="zero" format="2">
+  <advance width="500"/>
+  <unicode hex="0030"/>
+  <outline>
+    <contour>
+      <point x="219" y="724" type="line"/>
+      <point x="77" y="596" type="line"/>
+      <point x="63" y="111" type="line"/>
+      <point x="176" y="-8" type="line"/>
+      <point x="341" y="-9" type="line"/>
+      <point x="476" y="97" type="line"/>
+      <point x="481" y="617" type="line"/>
+      <point x="358" y="728" type="line"/>
+    </contour>
+    <contour>
+      <point x="342" y="686" type="line"/>
+      <point x="439" y="599" type="line"/>
+      <point x="434" y="117" type="line"/>
+      <point x="327" y="33" type="line"/>
+      <point x="194" y="34" type="line"/>
+      <point x="105" y="127" type="line"/>
+      <point x="119" y="576" type="line"/>
+      <point x="235" y="682" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>xyz.fontra.glyph.source.customData</key>
+      <dict>
+        <key>xyz.dg4.stroke</key>
+        <dict>
+          <key>defaults</key>
+          <dict>
+            <key>width</key>
+            <integer>42</integer>
+          </dict>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

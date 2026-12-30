@@ -366,6 +366,8 @@
     <string>ncaron.glif</string>
     <key>ncommaaccent</key>
     <string>ncommaaccent.glif</string>
+    <key>nine</key>
+    <string>nine.glif</string>
     <key>ntilde</key>
     <string>ntilde.glif</string>
     <key>o</key>
@@ -500,5 +502,7 @@
     <string>zcaron.glif</string>
     <key>zdotaccent</key>
     <string>zdotaccent.glif</string>
+    <key>zero</key>
+    <string>zero.glif</string>
   </dict>
 </plist>
