@@ -2321,6 +2321,32 @@
             <key>source</key>
             <string>suggested</string>
           </dict>
+          <key>percent</key>
+          <dict>
+            <key>base</key>
+            <string>I</string>
+            <key>category</key>
+            <string>upper</string>
+            <key>marks</key>
+            <array>
+              <dict>
+                <key>anchor</key>
+                <string>top</string>
+                <key>glyph</key>
+                <string>ringcomb</string>
+              </dict>
+              <dict>
+                <key>anchor</key>
+                <string>top</string>
+                <key>glyph</key>
+                <string>ringcomb</string>
+                <key>on</key>
+                <string>ringcomb</string>
+              </dict>
+            </array>
+            <key>source</key>
+            <string>suggested</string>
+          </dict>
           <key>racute</key>
           <dict>
             <key>base</key>

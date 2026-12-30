@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="percent" format="2">
+  <advance width="683"/>
+  <unicode hex="0025"/>
+  <outline>
+    <component base="I" xScale="0.7279208348604873" xyScale="-0.5008047115223906" yxScale="0.4726284259971969" yScale="0.7819058932428624" xOffset="81.0668660571904" yOffset="151.19860781171445"/>
+    <component base="ringcomb" xScale="1.2416999831109539" xyScale="0.12057101560431176" yxScale="-0.15261388760965822" yScale="1.57169333539754" xOffset="307" yOffset="-567"/>
+    <component base="ringcomb" xScale="1.2382720772150413" xyScale="0.1517843228108398" yxScale="-0.19212242234387544" yScale="1.567354431536498" xOffset="675" yOffset="-961"/>
+  </outline>
+</glyph>
