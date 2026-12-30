@@ -230,6 +230,8 @@
     <string>cedillacomb.glif</string>
     <key>circumflex</key>
     <string>circumflex.glif</string>
+    <key>comma</key>
+    <string>comma.glif</string>
     <key>commaaccentcomb</key>
     <string>commaaccentcomb.glif</string>
     <key>d</key>
