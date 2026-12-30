@@ -1,8 +1,8 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="dotaccent" format="2">
-  <advance width="205"/>
+  <advance width="232"/>
   <unicode hex="02D9"/>
   <outline>
-    <component base="dotaccentcomb" xOffset="-199"/>
+    <component base="dotaccentcomb" xScale="0.7018038403323876" yScale="0.6631381851089104" xOffset="-238"/>
   </outline>
 </glyph>

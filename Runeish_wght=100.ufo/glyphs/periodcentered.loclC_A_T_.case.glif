@@ -2,6 +2,6 @@
 <glyph name="periodcentered.loclCAT.case" format="2">
   <advance width="216"/>
   <outline>
-    <component base="period" xScale="0.9454736305461152" yScale="0.850815853174172" xOffset="19" yOffset="303"/>
+    <component base="period" xScale="0.9454736305461152" yScale="0.850815853174172" xOffset="22" yOffset="326"/>
   </outline>
 </glyph>

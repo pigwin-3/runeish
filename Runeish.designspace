@@ -638,7 +638,7 @@
               </dict>
             </array>
             <key>source</key>
-            <string>suggested</string>
+            <string>manual</string>
           </dict>
           <key>Igrave</key>
           <dict>
@@ -1747,7 +1747,7 @@
             <key>legacy</key>
             <string>dotaccentcomb</string>
             <key>source</key>
-            <string>suggested</string>
+            <string>manual</string>
           </dict>
           <key>eacute</key>
           <dict>
