@@ -2,6 +2,41 @@
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
   <dict>
+    <key>A</key>
+    <dict>
+      <key>Y</key>
+      <integer>-133</integer>
+    </dict>
+    <key>Aacute</key>
+    <dict>
+      <key>Y</key>
+      <integer>-134</integer>
+    </dict>
+    <key>Acircumflex</key>
+    <dict>
+      <key>Y</key>
+      <integer>-137</integer>
+    </dict>
+    <key>Adieresis</key>
+    <dict>
+      <key>Y</key>
+      <integer>-92</integer>
+    </dict>
+    <key>Agrave</key>
+    <dict>
+      <key>Y</key>
+      <integer>-146</integer>
+    </dict>
+    <key>Aring</key>
+    <dict>
+      <key>Y</key>
+      <integer>-121</integer>
+    </dict>
+    <key>Atilde</key>
+    <dict>
+      <key>Y</key>
+      <integer>-118</integer>
+    </dict>
     <key>F</key>
     <dict>
       <key>G</key>
