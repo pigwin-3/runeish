@@ -19,6 +19,11 @@
         <dimension name="wght" xvalue="800"/>
       </location>
     </source>
+    <source filename="Runeish_Regular.ufo" name="::fontra003" familyname="Runeish" stylename="wght=200" layer="wght=200">
+      <location>
+        <dimension name="wght" xvalue="200"/>
+      </location>
+    </source>
   </sources>
   <lib>
     <dict>

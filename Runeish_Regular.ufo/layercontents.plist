@@ -6,5 +6,9 @@
       <string>public.default</string>
       <string>glyphs</string>
     </array>
+    <array>
+      <string>wght=200</string>
+      <string>glyphs.wght=200</string>
+    </array>
   </array>
 </plist>
