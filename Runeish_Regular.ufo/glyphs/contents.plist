@@ -340,6 +340,8 @@
     <string>macron.glif</string>
     <key>macroncomb</key>
     <string>macroncomb.glif</string>
+    <key>minus</key>
+    <string>minus.glif</string>
     <key>n</key>
     <string>n.glif</string>
     <key>nacute</key>
@@ -412,6 +414,8 @@
     <string>tilde.glif</string>
     <key>tildecomb</key>
     <string>tildecomb.glif</string>
+    <key>trademark</key>
+    <string>trademark.glif</string>
     <key>u</key>
     <string>u.glif</string>
     <key>uacute</key>
