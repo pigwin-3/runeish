@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ogonek" format="2">
+  <advance width="500"/>
+  <unicode hex="02DB"/>
+  <outline>
+    <contour>
+      <point x="137" y="12" type="line"/>
+      <point x="65" y="-44" type="line"/>
+      <point x="62" y="-47" type="line"/>
+      <point x="61" y="-51" type="line"/>
+      <point x="29" y="-126" type="line"/>
+      <point x="26" y="-135" type="line"/>
+      <point x="31" y="-143" type="line"/>
+      <point x="57" y="-189" type="line"/>
+      <point x="63" y="-201" type="line"/>
+      <point x="77" y="-199" type="line"/>
+      <point x="167" y="-178" type="line"/>
+      <point x="163" y="-150" type="line"/>
+      <point x="85" y="-158" type="line"/>
+      <point x="70" y="-131" type="line"/>
+      <point x="92" y="-67" type="line"/>
+      <point x="153" y="-6" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>xyz.fontra.glyph.source.customData</key>
+      <dict>
+        <key>xyz.dg4.stroke</key>
+        <dict>
+          <key>defaults</key>
+          <dict>
+            <key>width</key>
+            <integer>40</integer>
+          </dict>
+          <key>points</key>
+          <dict>
+            <key>DQY3xMlIH2</key>
+            <dict>
+              <key>width</key>
+              <real>35.07</real>
+            </dict>
+            <key>NW0xf4t41o</key>
+            <dict>
+              <key>width</key>
+              <real>29.3</real>
+            </dict>
+            <key>RG7VMsddbw</key>
+            <dict>
+              <key>width</key>
+              <real>40.06</real>
+            </dict>
+            <key>eGMyObkYau</key>
+            <dict>
+              <key>width</key>
+              <real>25.11</real>
+            </dict>
+          </dict>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>
