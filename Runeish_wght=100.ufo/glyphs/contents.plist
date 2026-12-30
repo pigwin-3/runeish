@@ -328,6 +328,8 @@
     <string>ocircumflex.glif</string>
     <key>odieresis</key>
     <string>odieresis.glif</string>
+    <key>oe</key>
+    <string>oe.glif</string>
     <key>ogonek</key>
     <string>ogonek.glif</string>
     <key>ogonekcomb</key>
@@ -364,6 +366,8 @@
     <string>t.glif</string>
     <key>tcaron</key>
     <string>tcaron.glif</string>
+    <key>trademark</key>
+    <string>trademark.glif</string>
     <key>u</key>
     <string>u.glif</string>
     <key>uacute</key>
