@@ -1,8 +1,0 @@
-<?xml version='1.0' encoding='UTF-8'?>
-<glyph name="bullet" format="2">
-  <advance width="500"/>
-  <unicode hex="2022"/>
-  <outline>
-    <component base="period" xScale="1.3670869754572543" yScale="1.425911530289787" xOffset="30.31652098170983" yOffset="294.7424394258051"/>
-  </outline>
-</glyph>
