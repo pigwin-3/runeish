@@ -2,5 +2,6 @@
 <glyph name="caroncomb.alt" format="2">
   <advance width="500"/>
   <outline>
+    <component base="caroncomb"/>
   </outline>
 </glyph>

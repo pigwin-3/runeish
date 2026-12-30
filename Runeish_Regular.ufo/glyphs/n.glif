@@ -2,7 +2,7 @@
 <glyph name="n" format="2">
   <advance width="500"/>
   <unicode hex="006E"/>
-  <anchor x="235" y="0" name="bottom"/>
+  <anchor x="69" y="3" name="bottom"/>
   <anchor x="400" y="0" name="ogonek"/>
   <anchor x="235" y="510" name="top"/>
   <outline>

@@ -1907,7 +1907,7 @@
               </dict>
             </array>
             <key>source</key>
-            <string>suggested</string>
+            <string>manual</string>
           </dict>
           <key>gdotaccent</key>
           <dict>
