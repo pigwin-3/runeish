@@ -1,31 +1,31 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="g" format="2">
-  <advance width="421"/>
+  <advance width="446"/>
   <unicode hex="0067"/>
-  <anchor x="192" y="-191" name="bottom"/>
-  <anchor x="375" y="0" name="ogonek"/>
-  <anchor x="198" y="510" name="top"/>
+  <anchor x="217" y="-191" name="bottom"/>
+  <anchor x="400" y="0" name="ogonek"/>
+  <anchor x="223" y="510" name="top"/>
   <outline>
     <contour>
-      <point x="350" y="152" type="line"/>
-      <point x="204" y="63" type="line"/>
-      <point x="62" y="255" type="line"/>
-      <point x="195" y="470" type="line"/>
-      <point x="340" y="439" type="line"/>
-      <point x="339" y="10" type="line"/>
-      <point x="282" y="-126" type="line"/>
-      <point x="163" y="-132" type="line"/>
-      <point x="58" y="-76" type="line"/>
-      <point x="32" y="-118" type="line"/>
-      <point x="138" y="-196" type="line"/>
-      <point x="147" y="-202" type="line"/>
-      <point x="330" y="-192" type="line"/>
-      <point x="407" y="-4" type="line"/>
-      <point x="410" y="495" type="line"/>
-      <point x="161" y="548" type="line"/>
-      <point x="-22" y="251" type="line"/>
-      <point x="187" y="-30" type="line"/>
-      <point x="382" y="100" type="line"/>
+      <point x="375" y="152" type="line"/>
+      <point x="229" y="63" type="line"/>
+      <point x="87" y="255" type="line"/>
+      <point x="220" y="470" type="line"/>
+      <point x="365" y="439" type="line"/>
+      <point x="364" y="10" type="line"/>
+      <point x="307" y="-126" type="line"/>
+      <point x="188" y="-132" type="line"/>
+      <point x="83" y="-76" type="line"/>
+      <point x="57" y="-118" type="line"/>
+      <point x="163" y="-196" type="line"/>
+      <point x="172" y="-202" type="line"/>
+      <point x="355" y="-192" type="line"/>
+      <point x="432" y="-4" type="line"/>
+      <point x="435" y="495" type="line"/>
+      <point x="186" y="548" type="line"/>
+      <point x="3" y="251" type="line"/>
+      <point x="212" y="-30" type="line"/>
+      <point x="407" y="100" type="line"/>
     </contour>
   </outline>
   <lib>
