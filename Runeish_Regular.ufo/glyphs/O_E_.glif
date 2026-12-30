@@ -11,8 +11,9 @@
       <point x="52" y="243" type="line"/>
       <point x="100" y="107" type="line"/>
       <point x="263" y="-13" type="line"/>
-      <point x="471" y="1" type="line"/>
-      <point x="467" y="69" type="line"/>
+      <point x="471" y="0" type="line"/>
+      <point x="396" y="28" type="line"/>
+      <point x="396" y="63" type="line"/>
       <point x="283" y="57" type="line"/>
       <point x="158" y="149" type="line"/>
       <point x="122" y="255" type="line"/>
