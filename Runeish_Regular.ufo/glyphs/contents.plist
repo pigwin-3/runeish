@@ -34,6 +34,8 @@
     <string>C_acute.glif</string>
     <key>Ccaron</key>
     <string>C_caron.glif</string>
+    <key>Ccedilla</key>
+    <string>C_cedilla.glif</string>
     <key>Cdotaccent</key>
     <string>C_dotaccent.glif</string>
     <key>D</key>
@@ -64,6 +66,8 @@
     <string>G_.glif</string>
     <key>Gbreve</key>
     <string>G_breve.glif</string>
+    <key>Gcommaaccent</key>
+    <string>G_commaaccent.glif</string>
     <key>Gdotaccent</key>
     <string>G_dotaccent.glif</string>
     <key>Germandbls</key>
@@ -94,12 +98,16 @@
     <string>J_.glif</string>
     <key>K</key>
     <string>K_.glif</string>
+    <key>Kcommaaccent</key>
+    <string>K_commaaccent.glif</string>
     <key>L</key>
     <string>L_.glif</string>
     <key>Lacute</key>
     <string>L_acute.glif</string>
     <key>Lcaron</key>
     <string>L_caron.glif</string>
+    <key>Lcommaaccent</key>
+    <string>L_commaaccent.glif</string>
     <key>M</key>
     <string>M_.glif</string>
     <key>N</key>
@@ -108,6 +116,8 @@
     <string>N_acute.glif</string>
     <key>Ncaron</key>
     <string>N_caron.glif</string>
+    <key>Ncommaaccent</key>
+    <string>N_commaaccent.glif</string>
     <key>Ngrave</key>
     <string>N_grave.glif</string>
     <key>Ntilde</key>
@@ -144,6 +154,8 @@
     <string>S_acute.glif</string>
     <key>Scaron</key>
     <string>S_caron.glif</string>
+    <key>Scedilla</key>
+    <string>S_cedilla.glif</string>
     <key>Scommaaccent</key>
     <string>S_commaaccent.glif</string>
     <key>T</key>
@@ -256,10 +268,14 @@
     <string>caroncomb.alt.glif</string>
     <key>ccaron</key>
     <string>ccaron.glif</string>
+    <key>ccedilla</key>
+    <string>ccedilla.glif</string>
     <key>cdotaccent</key>
     <string>cdotaccent.glif</string>
     <key>cedilla</key>
     <string>cedilla.glif</string>
+    <key>cedillacomb</key>
+    <string>cedillacomb.glif</string>
     <key>circumflex</key>
     <string>circumflex.glif</string>
     <key>circumflexcomb</key>
@@ -328,6 +344,8 @@
     <string>g.glif</string>
     <key>gbreve</key>
     <string>gbreve.glif</string>
+    <key>gcommaaccent</key>
+    <string>gcommaaccent.glif</string>
     <key>gdotaccent</key>
     <string>gdotaccent.glif</string>
     <key>grave</key>
@@ -368,12 +386,16 @@
     <string>jdotless.glif</string>
     <key>k</key>
     <string>k.glif</string>
+    <key>kcommaaccent</key>
+    <string>kcommaaccent.glif</string>
     <key>l</key>
     <string>l.glif</string>
     <key>lacute</key>
     <string>lacute.glif</string>
     <key>lcaron</key>
     <string>lcaron.glif</string>
+    <key>lcommaaccent</key>
+    <string>lcommaaccent.glif</string>
     <key>m</key>
     <string>m.glif</string>
     <key>macron</key>
@@ -388,6 +410,8 @@
     <string>nacute.glif</string>
     <key>ncaron</key>
     <string>ncaron.glif</string>
+    <key>ncommaaccent</key>
+    <string>ncommaaccent.glif</string>
     <key>ntilde</key>
     <string>ntilde.glif</string>
     <key>numbersign</key>
@@ -454,6 +478,8 @@
     <string>sacute.glif</string>
     <key>scaron</key>
     <string>scaron.glif</string>
+    <key>scedilla</key>
+    <string>scedilla.glif</string>
     <key>scommaaccent</key>
     <string>scommaaccent.glif</string>
     <key>semicolon</key>

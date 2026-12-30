@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="cedillacomb" format="2">
+  <advance width="500"/>
+  <unicode hex="0327"/>
+  <anchor x="252" y="1" name="_bottom"/>
+  <outline>
+    <contour>
+      <point x="229" y="7" type="line"/>
+      <point x="221" y="-66" type="line"/>
+      <point x="294" y="-83" type="line"/>
+      <point x="310" y="-120" type="line"/>
+      <point x="296" y="-152" type="line"/>
+      <point x="247" y="-177" type="line"/>
+      <point x="206" y="-182" type="line"/>
+      <point x="204" y="-220" type="line"/>
+      <point x="258" y="-216" type="line"/>
+      <point x="329" y="-180" type="line"/>
+      <point x="351" y="-119" type="line"/>
+      <point x="328" y="-58" type="line"/>
+      <point x="266" y="-40" type="line"/>
+      <point x="271" y="3" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>xyz.fontra.glyph.source.customData</key>
+      <dict>
+        <key>xyz.dg4.stroke</key>
+        <dict>
+          <key>defaults</key>
+          <dict>
+            <key>width</key>
+            <integer>42</integer>
+          </dict>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>
