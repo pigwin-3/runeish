@@ -392,6 +392,8 @@
     <string>ogonekcomb.glif</string>
     <key>ograve</key>
     <string>ograve.glif</string>
+    <key>one</key>
+    <string>one.glif</string>
     <key>oslash</key>
     <string>oslash.glif</string>
     <key>otilde</key>
@@ -448,8 +450,12 @@
     <string>tcaron.glif</string>
     <key>tcommaaccent</key>
     <string>tcommaaccent.glif</string>
+    <key>three</key>
+    <string>three.glif</string>
     <key>trademark</key>
     <string>trademark.glif</string>
+    <key>two</key>
+    <string>two.glif</string>
     <key>u</key>
     <string>u.glif</string>
     <key>uacute</key>
