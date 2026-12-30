@@ -424,6 +424,10 @@
     <string>periodcentered.loclC_A_T_.case.glif</string>
     <key>q</key>
     <string>q.glif</string>
+    <key>quoteleft</key>
+    <string>quoteleft.glif</string>
+    <key>quoteright</key>
+    <string>quoteright.glif</string>
     <key>quotesingle</key>
     <string>quotesingle.glif</string>
     <key>r</key>

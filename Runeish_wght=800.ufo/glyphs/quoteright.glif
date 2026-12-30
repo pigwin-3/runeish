@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="quoteright" format="2">
+  <advance width="500"/>
+  <unicode hex="2019"/>
+  <outline>
+    <component base="quoteleft" xScale="-0.999839240653403" xyScale="-0.017930221683695072" yxScale="0.017930221683695072" yScale="-0.999839240653403" xOffset="229" yOffset="1263"/>
+  </outline>
+</glyph>
