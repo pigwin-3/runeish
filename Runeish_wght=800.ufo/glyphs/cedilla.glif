@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="cedilla" format="2">
+  <advance width="500"/>
+  <unicode hex="00B8"/>
+  <outline>
+    <contour>
+      <point x="61" y="4" type="line"/>
+      <point x="53" y="-25" type="line"/>
+      <point x="44" y="-66" type="line"/>
+      <point x="82" y="-71" type="line"/>
+      <point x="104" y="-82" type="line"/>
+      <point x="113" y="-114" type="line"/>
+      <point x="105" y="-130" type="line"/>
+      <point x="64" y="-142" type="line"/>
+      <point x="67" y="-228" type="line"/>
+      <point x="158" y="-211" type="line"/>
+      <point x="176" y="-209" type="line"/>
+      <point x="201" y="-194" type="line"/>
+      <point x="234" y="-156" type="line"/>
+      <point x="247" y="-109" type="line"/>
+      <point x="241" y="-80" type="line"/>
+      <point x="227" y="-52" type="line"/>
+      <point x="206" y="-37" type="line"/>
+      <point x="197" y="-34" type="line"/>
+      <point x="169" y="-27" type="line"/>
+      <point x="175" y="4" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>xyz.fontra.glyph.source.customData</key>
+      <dict>
+        <key>xyz.dg4.stroke</key>
+        <dict>
+          <key>defaults</key>
+          <dict>
+            <key>width</key>
+            <integer>120</integer>
+          </dict>
+          <key>points</key>
+          <dict>
+            <key>1bUFOU9wb3</key>
+            <dict>
+              <key>width</key>
+              <real>71.28</real>
+            </dict>
+            <key>4vgdE9xkeE</key>
+            <dict>
+              <key>width</key>
+              <real>90.03</real>
+            </dict>
+            <key>Mnabjaf1E7</key>
+            <dict>
+              <key>width</key>
+              <real>76.54</real>
+            </dict>
+            <key>ejlkeAG5Pw</key>
+            <dict>
+              <key>width</key>
+              <real>89.8</real>
+            </dict>
+          </dict>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

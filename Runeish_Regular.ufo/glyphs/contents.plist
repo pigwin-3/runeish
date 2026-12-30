@@ -100,8 +100,6 @@
     <string>L_acute.glif</string>
     <key>Lcaron</key>
     <string>L_caron.glif</string>
-    <key>Lslash</key>
-    <string>L_slash.glif</string>
     <key>M</key>
     <string>M_.glif</string>
     <key>N</key>
@@ -256,6 +254,8 @@
     <string>ccaron.glif</string>
     <key>cdotaccent</key>
     <string>cdotaccent.glif</string>
+    <key>cedilla</key>
+    <string>cedilla.glif</string>
     <key>cedillacomb</key>
     <string>cedillacomb.glif</string>
     <key>circumflex</key>

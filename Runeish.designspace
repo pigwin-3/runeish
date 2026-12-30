@@ -1710,7 +1710,7 @@
             <key>legacy</key>
             <string>cedillacomb</string>
             <key>source</key>
-            <string>suggested</string>
+            <string>manual</string>
           </dict>
           <key>circumflex</key>
           <dict>

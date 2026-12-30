@@ -2,6 +2,19 @@
 <glyph name="jdotless" format="2">
   <advance width="500"/>
   <unicode hex="0237"/>
+  <anchor x="62" y="0" name="bottom"/>
+  <anchor x="151" y="0" name="ogonek"/>
+  <anchor x="62" y="510" name="top"/>
   <outline>
+    <contour>
+      <point x="82" y="522" type="line"/>
+      <point x="82" y="-90" type="line"/>
+      <point x="61" y="-128" type="line"/>
+      <point x="-27" y="-128" type="line"/>
+      <point x="-27" y="-197" type="line"/>
+      <point x="101" y="-197" type="line"/>
+      <point x="151" y="-108" type="line"/>
+      <point x="151" y="522" type="line"/>
+    </contour>
   </outline>
 </glyph>

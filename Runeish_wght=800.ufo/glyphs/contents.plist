@@ -224,6 +224,8 @@
     <string>ccaron.glif</string>
     <key>cdotaccent</key>
     <string>cdotaccent.glif</string>
+    <key>cedilla</key>
+    <string>cedilla.glif</string>
     <key>cedillacomb</key>
     <string>cedillacomb.glif</string>
     <key>circumflex</key>
