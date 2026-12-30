@@ -362,6 +362,8 @@
     <string>hbar.glif</string>
     <key>hungarumlautcomb</key>
     <string>hungarumlautcomb.glif</string>
+    <key>hyphen</key>
+    <string>hyphen.glif</string>
     <key>i</key>
     <string>i.glif</string>
     <key>iacute</key>
