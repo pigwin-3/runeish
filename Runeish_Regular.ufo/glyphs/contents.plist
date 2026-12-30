@@ -144,10 +144,14 @@
     <string>S_acute.glif</string>
     <key>Scaron</key>
     <string>S_caron.glif</string>
+    <key>Scommaaccent</key>
+    <string>S_commaaccent.glif</string>
     <key>T</key>
     <string>T_.glif</string>
     <key>Tcaron</key>
     <string>T_caron.glif</string>
+    <key>Tcommaaccent</key>
+    <string>T_commaaccent.glif</string>
     <key>Thorn</key>
     <string>T_horn.glif</string>
     <key>U</key>
@@ -422,6 +426,8 @@
     <string>sacute.glif</string>
     <key>scaron</key>
     <string>scaron.glif</string>
+    <key>scommaaccent</key>
+    <string>scommaaccent.glif</string>
     <key>slash</key>
     <string>slash.glif</string>
     <key>space</key>
@@ -430,6 +436,8 @@
     <string>t.glif</string>
     <key>tcaron</key>
     <string>tcaron.glif</string>
+    <key>tcommaaccent</key>
+    <string>tcommaaccent.glif</string>
     <key>tilde</key>
     <string>tilde.glif</string>
     <key>tildecomb</key>

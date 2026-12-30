@@ -2,7 +2,7 @@
 <glyph name="T" format="2">
   <advance width="487"/>
   <unicode hex="0054"/>
-  <anchor x="237" y="0" name="bottom"/>
+  <anchor x="210" y="5" name="bottom"/>
   <anchor x="460" y="0" name="ogonek"/>
   <anchor x="237" y="760" name="top"/>
   <anchor x="242" y="760" name="top.cap"/>
