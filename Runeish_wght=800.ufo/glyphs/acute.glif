@@ -2,7 +2,8 @@
 <glyph name="acute" format="2">
   <advance width="174"/>
   <unicode hex="00B4"/>
+  <anchor x="99" y="582" name="_top"/>
   <outline>
-    <component base="acutecomb" xOffset="-228"/>
+    <component base="acutecomb" xOffset="-163" yOffset="-137"/>
   </outline>
 </glyph>
