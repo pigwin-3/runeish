@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="seven" format="2">
+  <advance width="559"/>
+  <unicode hex="0037"/>
+  <outline>
+    <contour>
+      <point x="238" y="-19" type="line"/>
+      <point x="562" y="705" type="line"/>
+      <point x="31" y="711" type="line"/>
+      <point x="29" y="591" type="line"/>
+      <point x="378" y="587" type="line"/>
+      <point x="128" y="31" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>xyz.fontra.glyph.source.customData</key>
+      <dict>
+        <key>xyz.dg4.stroke</key>
+        <dict>
+          <key>defaults</key>
+          <dict>
+            <key>width</key>
+            <integer>120</integer>
+          </dict>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

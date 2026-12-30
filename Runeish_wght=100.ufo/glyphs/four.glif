@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="four" format="2">
+  <advance width="500"/>
+  <unicode hex="0034"/>
+  <outline>
+    <contour>
+      <point x="413" y="2" type="line"/>
+      <point x="411" y="704" type="line"/>
+      <point x="369" y="704" type="line"/>
+      <point x="371" y="2" type="line"/>
+    </contour>
+    <contour>
+      <point x="80" y="694" type="line"/>
+      <point x="63" y="311" type="line"/>
+      <point x="391" y="320" type="line"/>
+      <point x="389" y="362" type="line"/>
+      <point x="107" y="355" type="line"/>
+      <point x="122" y="692" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>xyz.fontra.glyph.source.customData</key>
+      <dict>
+        <key>xyz.dg4.stroke</key>
+        <dict>
+          <key>defaults</key>
+          <dict>
+            <key>width</key>
+            <integer>42</integer>
+          </dict>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

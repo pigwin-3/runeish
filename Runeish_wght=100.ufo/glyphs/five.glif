@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="five" format="2">
+  <advance width="500"/>
+  <unicode hex="0035"/>
+  <outline>
+    <contour>
+      <point x="473" y="691" type="line"/>
+      <point x="157" y="694" type="line"/>
+      <point x="117" y="357" type="line"/>
+      <point x="379" y="368" type="line"/>
+      <point x="425" y="158" type="line"/>
+      <point x="289" y="53" type="line"/>
+      <point x="135" y="114" type="line"/>
+      <point x="119" y="74" type="line"/>
+      <point x="295" y="5" type="line"/>
+      <point x="471" y="140" type="line"/>
+      <point x="413" y="412" type="line"/>
+      <point x="165" y="401" type="line"/>
+      <point x="195" y="652" type="line"/>
+      <point x="473" y="649" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>xyz.fontra.glyph.source.customData</key>
+      <dict>
+        <key>xyz.dg4.stroke</key>
+        <dict>
+          <key>defaults</key>
+          <dict>
+            <key>width</key>
+            <integer>42</integer>
+          </dict>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>
