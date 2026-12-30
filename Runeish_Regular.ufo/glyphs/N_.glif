@@ -5,6 +5,7 @@
   <anchor x="251" y="735" name="top"/>
   <anchor x="272" y="0" name="bottom"/>
   <anchor x="447" y="0" name="ogonek"/>
+  <anchor x="272" y="760" name="top.cap"/>
   <outline>
     <contour>
       <point x="97" y="0" type="line"/>

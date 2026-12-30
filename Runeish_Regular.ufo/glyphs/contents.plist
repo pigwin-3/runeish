@@ -20,6 +20,8 @@
     <string>A_grave.glif</string>
     <key>Amacron</key>
     <string>A_macron.glif</string>
+    <key>Aogonek</key>
+    <string>A_ogonek.glif</string>
     <key>Aring</key>
     <string>A_ring.glif</string>
     <key>Atilde</key>
@@ -54,6 +56,8 @@
     <string>E_grave.glif</string>
     <key>Emacron</key>
     <string>E_macron.glif</string>
+    <key>Eogonek</key>
+    <string>E_ogonek.glif</string>
     <key>F</key>
     <string>F_.glif</string>
     <key>G</key>
@@ -82,6 +86,8 @@
     <string>I_i-cy.glif</string>
     <key>Imacron</key>
     <string>I_macron.glif</string>
+    <key>Iogonek</key>
+    <string>I_ogonek.glif</string>
     <key>J</key>
     <string>J_.glif</string>
     <key>K</key>
@@ -154,6 +160,8 @@
     <string>U_grave.glif</string>
     <key>Umacron</key>
     <string>U_macron.glif</string>
+    <key>Uogonek</key>
+    <string>U_ogonek.glif</string>
     <key>Uring</key>
     <string>U_ring.glif</string>
     <key>V</key>
@@ -210,6 +218,8 @@
     <string>amacron.glif</string>
     <key>ampersand</key>
     <string>ampersand.glif</string>
+    <key>aogonek</key>
+    <string>aogonek.glif</string>
     <key>aring</key>
     <string>aring.glif</string>
     <key>asciitilde</key>
@@ -282,6 +292,8 @@
     <string>ellipsis.glif</string>
     <key>emacron</key>
     <string>emacron.glif</string>
+    <key>eogonek</key>
+    <string>eogonek.glif</string>
     <key>exclam</key>
     <string>exclam.glif</string>
     <key>exclam.full</key>
@@ -318,6 +330,8 @@
     <string>i.glif</string>
     <key>idotless</key>
     <string>idotless.glif</string>
+    <key>iogonek</key>
+    <string>iogonek.glif</string>
     <key>j</key>
     <string>j.glif</string>
     <key>jdotless</key>
@@ -414,6 +428,8 @@
     <string>ugrave.glif</string>
     <key>umacron</key>
     <string>umacron.glif</string>
+    <key>uogonek</key>
+    <string>uogonek.glif</string>
     <key>uring</key>
     <string>uring.glif</string>
     <key>v</key>
