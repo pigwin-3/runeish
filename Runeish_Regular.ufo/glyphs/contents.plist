@@ -298,6 +298,10 @@
     <string>ellipsis.glif</string>
     <key>emacron</key>
     <string>emacron.glif</string>
+    <key>emdash</key>
+    <string>emdash.glif</string>
+    <key>endash</key>
+    <string>endash.glif</string>
     <key>eogonek</key>
     <string>eogonek.glif</string>
     <key>euro</key>
@@ -358,6 +362,8 @@
     <string>macron.glif</string>
     <key>macroncomb</key>
     <string>macroncomb.glif</string>
+    <key>minus</key>
+    <string>minus.glif</string>
     <key>n</key>
     <string>n.glif</string>
     <key>nacute</key>
