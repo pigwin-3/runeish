@@ -2,6 +2,15 @@
 <glyph name="idotless" format="2">
   <advance width="500"/>
   <unicode hex="0131"/>
+  <anchor x="145" y="-1" name="bottom"/>
+  <anchor x="176" y="-1" name="ogonek"/>
+  <anchor x="143" y="578" name="top"/>
   <outline>
+    <contour>
+      <point x="83" y="531" type="line"/>
+      <point x="83" y="0" type="line"/>
+      <point x="203" y="0" type="line"/>
+      <point x="203" y="531" type="line"/>
+    </contour>
   </outline>
 </glyph>

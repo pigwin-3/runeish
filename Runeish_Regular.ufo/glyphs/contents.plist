@@ -266,6 +266,8 @@
     <string>circumflex.glif</string>
     <key>circumflexcomb</key>
     <string>circumflexcomb.glif</string>
+    <key>colon</key>
+    <string>colon.glif</string>
     <key>comma</key>
     <string>comma.glif</string>
     <key>commaaccentcomb</key>
@@ -278,6 +280,8 @@
     <string>dieresis.glif</string>
     <key>dieresiscomb</key>
     <string>dieresiscomb.glif</string>
+    <key>divide</key>
+    <string>divide.glif</string>
     <key>dollar</key>
     <string>dollar.glif</string>
     <key>dotaccent</key>
@@ -344,8 +348,20 @@
     <string>hungarumlautcomb.glif</string>
     <key>i</key>
     <string>i.glif</string>
+    <key>iacute</key>
+    <string>iacute.glif</string>
+    <key>icircumflex</key>
+    <string>icircumflex.glif</string>
+    <key>idieresis</key>
+    <string>idieresis.glif</string>
+    <key>idotaccent</key>
+    <string>idotaccent.glif</string>
     <key>idotless</key>
     <string>idotless.glif</string>
+    <key>igrave</key>
+    <string>igrave.glif</string>
+    <key>imacron</key>
+    <string>imacron.glif</string>
     <key>iogonek</key>
     <string>iogonek.glif</string>
     <key>j</key>
@@ -428,6 +444,8 @@
     <string>scaron.glif</string>
     <key>scommaaccent</key>
     <string>scommaaccent.glif</string>
+    <key>semicolon</key>
+    <string>semicolon.glif</string>
     <key>slash</key>
     <string>slash.glif</string>
     <key>space</key>
