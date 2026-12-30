@@ -262,6 +262,8 @@
     <string>emacron.glif</string>
     <key>eogonek</key>
     <string>eogonek.glif</string>
+    <key>euro</key>
+    <string>euro.glif</string>
     <key>f</key>
     <string>f.glif</string>
     <key>g</key>
@@ -334,6 +336,8 @@
     <string>p.glif</string>
     <key>period</key>
     <string>period.glif</string>
+    <key>periodcentered.loclCAT.case</key>
+    <string>periodcentered.loclC_A_T_.case.glif</string>
     <key>q</key>
     <string>q.glif</string>
     <key>r</key>
