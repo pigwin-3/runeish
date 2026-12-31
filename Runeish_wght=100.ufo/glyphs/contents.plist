@@ -332,6 +332,8 @@
     <string>gdotaccent.glif</string>
     <key>germandbls</key>
     <string>germandbls.glif</string>
+    <key>grave</key>
+    <string>grave.glif</string>
     <key>gravecomb</key>
     <string>gravecomb.glif</string>
     <key>h</key>
@@ -478,6 +480,8 @@
     <string>tcommaaccent.glif</string>
     <key>three</key>
     <string>three.glif</string>
+    <key>tilde</key>
+    <string>tilde.glif</string>
     <key>trademark</key>
     <string>trademark.glif</string>
     <key>two</key>
