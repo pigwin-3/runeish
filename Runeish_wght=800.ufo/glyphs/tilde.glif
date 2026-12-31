@@ -1,8 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="tilde" format="2">
-  <advance width="332"/>
+  <advance width="360"/>
   <unicode hex="02DC"/>
+  <anchor x="215" y="556" name="_top"/>
   <outline>
-    <component base="tildecomb" xOffset="6"/>
+    <component base="tildecomb" xOffset="-3"/>
   </outline>
 </glyph>
