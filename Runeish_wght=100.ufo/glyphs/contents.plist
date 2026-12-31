@@ -288,8 +288,6 @@
     <string>dollar.glif</string>
     <key>dotaccent</key>
     <string>dotaccent.glif</string>
-    <key>dotaccentcomb</key>
-    <string>dotaccentcomb.glif</string>
     <key>e</key>
     <string>e.glif</string>
     <key>eacute</key>
@@ -472,6 +470,8 @@
     <string>seven.glif</string>
     <key>six</key>
     <string>six.glif</string>
+    <key>space</key>
+    <string>space.glif</string>
     <key>t</key>
     <string>t.glif</string>
     <key>tcaron</key>
