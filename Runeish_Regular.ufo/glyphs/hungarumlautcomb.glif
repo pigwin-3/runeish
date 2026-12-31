@@ -2,6 +2,8 @@
 <glyph name="hungarumlautcomb" format="2">
   <advance width="500"/>
   <unicode hex="030B"/>
+  <anchor x="155" y="579" name="_top"/>
   <outline>
+    <component base="hungarumlaut"/>
   </outline>
 </glyph>

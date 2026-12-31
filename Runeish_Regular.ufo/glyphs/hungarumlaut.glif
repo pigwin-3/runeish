@@ -1,0 +1,97 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hungarumlaut" format="2">
+  <advance width="500"/>
+  <unicode hex="02DD"/>
+  <outline>
+    <contour>
+      <point x="124" y="604" type="line"/>
+      <point x="221" y="749" type="line"/>
+      <point x="130" y="752" type="line"/>
+      <point x="49" y="604" type="line"/>
+    </contour>
+    <contour>
+      <point x="261" y="604" type="line"/>
+      <point x="404" y="751" type="line"/>
+      <point x="290" y="752" type="line"/>
+      <point x="189" y="604" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>xyz.fontra.customData</key>
+      <dict>
+        <key>xyz.dg4.stroke.built</key>
+        <dict>
+          <key>5e77723e</key>
+          <dict>
+            <key>contours</key>
+            <array>
+              <dict>
+                <key>isClosed</key>
+                <false/>
+                <key>points</key>
+                <array>
+                  <dict>
+                    <key>x</key>
+                    <integer>82</integer>
+                    <key>y</key>
+                    <integer>602</integer>
+                  </dict>
+                  <dict>
+                    <key>x</key>
+                    <integer>173</integer>
+                    <key>y</key>
+                    <integer>751</integer>
+                  </dict>
+                </array>
+              </dict>
+              <dict>
+                <key>isClosed</key>
+                <false/>
+                <key>points</key>
+                <array>
+                  <dict>
+                    <key>x</key>
+                    <integer>242</integer>
+                    <key>y</key>
+                    <integer>600</integer>
+                  </dict>
+                  <dict>
+                    <key>x</key>
+                    <integer>333</integer>
+                    <key>y</key>
+                    <integer>749</integer>
+                  </dict>
+                </array>
+              </dict>
+            </array>
+            <key>outlines</key>
+            <dict>
+              <key>count</key>
+              <integer>2</integer>
+              <key>shape</key>
+              <string>1e2bb90a</string>
+              <key>x</key>
+              <integer>111</integer>
+              <key>y</key>
+              <integer>584</integer>
+            </dict>
+          </dict>
+        </dict>
+      </dict>
+      <key>xyz.fontra.glyph.source.customData</key>
+      <dict>
+        <key>xyz.dg4.stroke</key>
+        <dict>
+          <key>defaults</key>
+          <dict>
+            <key>cap</key>
+            <string>butt</string>
+            <key>width</key>
+            <integer>69</integer>
+          </dict>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

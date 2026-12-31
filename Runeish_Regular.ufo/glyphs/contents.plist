@@ -134,6 +134,8 @@
     <string>O_dieresis.glif</string>
     <key>Ograve</key>
     <string>O_grave.glif</string>
+    <key>Ohungarumlaut</key>
+    <string>O_hungarumlaut.glif</string>
     <key>Oslash</key>
     <string>O_slash.glif</string>
     <key>Otilde</key>
@@ -178,6 +180,8 @@
     <string>U_dieresisgrave.glif</string>
     <key>Ugrave</key>
     <string>U_grave.glif</string>
+    <key>Uhungarumlaut</key>
+    <string>U_hungarumlaut.glif</string>
     <key>Umacron</key>
     <string>U_macron.glif</string>
     <key>Uogonek</key>
@@ -372,6 +376,8 @@
     <string>h.glif</string>
     <key>hbar</key>
     <string>hbar.glif</string>
+    <key>hungarumlaut</key>
+    <string>hungarumlaut.glif</string>
     <key>hungarumlautcomb</key>
     <string>hungarumlautcomb.glif</string>
     <key>hyphen</key>
@@ -448,6 +454,8 @@
     <string>ogonekcomb.glif</string>
     <key>ograve</key>
     <string>ograve.glif</string>
+    <key>ohungarumlaut</key>
+    <string>ohungarumlaut.glif</string>
     <key>one</key>
     <string>one.glif</string>
     <key>oslash</key>
@@ -538,6 +546,8 @@
     <string>udieresis.glif</string>
     <key>ugrave</key>
     <string>ugrave.glif</string>
+    <key>uhungarumlaut</key>
+    <string>uhungarumlaut.glif</string>
     <key>umacron</key>
     <string>umacron.glif</string>
     <key>underscore</key>
