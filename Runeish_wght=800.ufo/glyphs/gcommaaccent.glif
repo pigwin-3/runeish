@@ -4,6 +4,6 @@
   <unicode hex="0123"/>
   <outline>
     <component base="g"/>
-    <component base="cedillacomb" xScale="-1.1189778067600855" xOffset="586" yOffset="827"/>
+    <component base="cedillacomb" xScale="-1.1189778067600855" xOffset="-1" yOffset="-244"/>
   </outline>
 </glyph>
