@@ -1,14 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="dotaccent" format="2">
-  <advance width="500"/>
+  <advance width="122"/>
   <unicode hex="02D9"/>
   <anchor x="103" y="661" name="_top"/>
   <outline>
-    <contour>
-      <point x="82" y="712" type="line"/>
-      <point x="82" y="670" type="line"/>
-      <point x="126" y="670" type="line"/>
-      <point x="126" y="712" type="line"/>
-    </contour>
+    <component base="dotaccentcomb" xOffset="-43"/>
   </outline>
 </glyph>
