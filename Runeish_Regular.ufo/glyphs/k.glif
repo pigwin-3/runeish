@@ -48,13 +48,13 @@
                     <key>x</key>
                     <integer>91</integer>
                     <key>y</key>
-                    <integer>745</integer>
+                    <integer>739</integer>
                   </dict>
                   <dict>
                     <key>x</key>
                     <integer>91</integer>
                     <key>y</key>
-                    <integer>5</integer>
+                    <integer>-1</integer>
                   </dict>
                 </array>
               </dict>
@@ -72,19 +72,19 @@
                     <key>x</key>
                     <integer>326</integer>
                     <key>y</key>
-                    <integer>500</integer>
+                    <integer>494</integer>
                   </dict>
                   <dict>
                     <key>x</key>
                     <integer>238</integer>
                     <key>y</key>
-                    <integer>417</integer>
+                    <integer>411</integer>
                   </dict>
                   <dict>
                     <key>x</key>
                     <integer>115</integer>
                     <key>y</key>
-                    <integer>298</integer>
+                    <integer>292</integer>
                   </dict>
                   <dict>
                     <key>attrs</key>
@@ -95,7 +95,7 @@
                     <key>x</key>
                     <integer>236</integer>
                     <key>y</key>
-                    <integer>142</integer>
+                    <integer>136</integer>
                   </dict>
                   <dict>
                     <key>attrs</key>
@@ -106,7 +106,7 @@
                     <key>x</key>
                     <integer>330</integer>
                     <key>y</key>
-                    <integer>22</integer>
+                    <integer>16</integer>
                   </dict>
                 </array>
               </dict>
@@ -120,7 +120,7 @@
               <key>x</key>
               <integer>57</integer>
               <key>y</key>
-              <integer>745</integer>
+              <integer>739</integer>
             </dict>
           </dict>
           <key>::fontra001</key>
