@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="at" format="2">
+  <advance width="868"/>
+  <unicode hex="0040"/>
+  <outline>
+    <contour>
+      <point x="591" y="-102" type="line"/>
+      <point x="438" y="-139" type="line"/>
+      <point x="233" y="-64" type="line"/>
+      <point x="134" y="232" type="line"/>
+      <point x="222" y="469" type="line"/>
+      <point x="472" y="609" type="line"/>
+      <point x="685" y="526" type="line"/>
+      <point x="763" y="272" type="line"/>
+      <point x="693" y="102" type="line"/>
+      <point x="612" y="132" type="line"/>
+      <point x="650" y="470" type="line"/>
+      <point x="394" y="518" type="line"/>
+      <point x="255" y="329" type="line"/>
+      <point x="244" y="44" type="line"/>
+      <point x="394" y="-38" type="line"/>
+      <point x="554" y="58" type="line"/>
+      <point x="518" y="143" type="line"/>
+      <point x="405" y="72" type="line"/>
+      <point x="366" y="102" type="line"/>
+      <point x="373" y="287" type="line"/>
+      <point x="446" y="386" type="line"/>
+      <point x="518" y="372" type="line"/>
+      <point x="482" y="52" type="line"/>
+      <point x="759" y="-52" type="line"/>
+      <point x="891" y="266" type="line"/>
+      <point x="783" y="616" type="line"/>
+      <point x="464" y="741" type="line"/>
+      <point x="124" y="553" type="line"/>
+      <point x="6" y="234" type="line"/>
+      <point x="137" y="-156" type="line"/>
+      <point x="432" y="-241" type="line"/>
+      <point x="579" y="-196" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>xyz.fontra.glyph.source.customData</key>
+      <dict>
+        <key>xyz.dg4.stroke</key>
+        <dict>
+          <key>defaults</key>
+          <dict>
+            <key>width</key>
+            <integer>120</integer>
+          </dict>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>
