@@ -4,6 +4,6 @@
   <unicode hex="017B"/>
   <outline>
     <component base="Z"/>
-    <component base="dotaccentcomb" xOffset="170" yOffset="232"/>
+    <component base="dotaccentcomb" xOffset="174" yOffset="93"/>
   </outline>
 </glyph>
