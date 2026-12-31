@@ -4,6 +4,6 @@
   <unicode hex="012B"/>
   <outline>
     <component base="idotless"/>
-    <component base="macroncomb" xOffset="107" yOffset="-48"/>
+    <component base="macroncomb" xOffset="105" yOffset="-42"/>
   </outline>
 </glyph>
