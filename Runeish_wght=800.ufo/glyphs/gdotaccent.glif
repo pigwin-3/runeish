@@ -2,8 +2,32 @@
 <glyph name="gdotaccent" format="2">
   <advance width="467"/>
   <unicode hex="0121"/>
+  <anchor x="228" y="-216" name="bottom"/>
+  <anchor x="397" y="0" name="ogonek"/>
+  <anchor x="211" y="563" name="top"/>
+  <anchor x="231.7869382748254" y="589.224109917259" name="_top"/>
   <outline>
-    <component base="g"/>
-    <component base="dotaccentcomb" xOffset="-86" yOffset="-165"/>
+    <contour>
+      <point x="355" y="176" type="line"/>
+      <point x="242" y="101" type="line"/>
+      <point x="145" y="255" type="line"/>
+      <point x="228" y="409" type="line"/>
+      <point x="337" y="386" type="line"/>
+      <point x="335" y="15" type="line"/>
+      <point x="285" y="-101" type="line"/>
+      <point x="192" y="-106" type="line"/>
+      <point x="97" y="-46" type="line"/>
+      <point x="33" y="-148" type="line"/>
+      <point x="144" y="-218" type="line"/>
+      <point x="160" y="-228" type="line"/>
+      <point x="367" y="-217" type="line"/>
+      <point x="455" y="-9" type="line"/>
+      <point x="457" y="484" type="line"/>
+      <point x="166" y="545" type="line"/>
+      <point x="5" y="251" type="line"/>
+      <point x="206" y="-67" type="line"/>
+      <point x="421" y="76" type="line"/>
+    </contour>
+    <component base="period" xScale="0.9425242241720108" yScale="0.8765179029117701" xOffset="131.61096760956184" yOffset="616.4016970192927"/>
   </outline>
 </glyph>
