@@ -2,8 +2,6 @@
 <glyph name="space" format="2">
   <advance width="500"/>
   <unicode hex="0020"/>
-  <anchor x="122" y="529" name="_top"/>
   <outline>
-    <component base="dotaccent" xOffset="49" yOffset="-43"/>
   </outline>
 </glyph>

@@ -4,8 +4,8 @@
   <unicode hex="0043"/>
   <anchor x="286" y="0" name="bottom"/>
   <anchor x="514" y="0" name="ogonek"/>
-  <anchor x="292" y="769" name="top"/>
-  <anchor x="286" y="732" name="top.cap"/>
+  <anchor x="286" y="760" name="top"/>
+  <anchor x="286" y="760" name="top.cap"/>
   <outline>
     <contour>
       <point x="491" y="649" type="line"/>

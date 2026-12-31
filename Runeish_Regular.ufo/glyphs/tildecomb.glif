@@ -4,6 +4,6 @@
   <unicode hex="0303"/>
   <anchor x="156" y="555" name="_top"/>
   <outline>
-    <component base="asciitilde" xScale="0.7361736533877264" xOffset="-24" yOffset="425"/>
+    <component base="tilde" xOffset="-56" yOffset="-2"/>
   </outline>
 </glyph>

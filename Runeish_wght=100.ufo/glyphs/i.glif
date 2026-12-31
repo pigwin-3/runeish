@@ -1,12 +1,22 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="i" format="2">
-  <advance width="500"/>
+  <advance width="153"/>
   <unicode hex="0069"/>
   <anchor x="101" y="0" name="bottom"/>
   <anchor x="132" y="0" name="ogonek"/>
   <outline>
-    <component base="idotless"/>
-    <component base="dotaccentcomb" xOffset="-29" yOffset="37"/>
+    <contour>
+      <point x="78" y="532" type="line"/>
+      <point x="78" y="1" type="line"/>
+      <point x="120" y="1" type="line"/>
+      <point x="120" y="532" type="line"/>
+    </contour>
+    <contour>
+      <point x="101" y="637" type="line"/>
+      <point x="136" y="664" type="line"/>
+      <point x="110" y="698" type="line"/>
+      <point x="75" y="671" type="line"/>
+    </contour>
   </outline>
   <lib>
     <dict>

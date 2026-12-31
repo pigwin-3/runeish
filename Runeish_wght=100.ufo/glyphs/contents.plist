@@ -288,6 +288,8 @@
     <string>dollar.glif</string>
     <key>dotaccent</key>
     <string>dotaccent.glif</string>
+    <key>dotaccentcomb</key>
+    <string>dotaccentcomb.glif</string>
     <key>e</key>
     <string>e.glif</string>
     <key>eacute</key>
@@ -330,8 +332,6 @@
     <string>gdotaccent.glif</string>
     <key>germandbls</key>
     <string>germandbls.glif</string>
-    <key>grave</key>
-    <string>grave.glif</string>
     <key>gravecomb</key>
     <string>gravecomb.glif</string>
     <key>h</key>
@@ -470,8 +470,6 @@
     <string>seven.glif</string>
     <key>six</key>
     <string>six.glif</string>
-    <key>space</key>
-    <string>space.glif</string>
     <key>t</key>
     <string>t.glif</string>
     <key>tcaron</key>
@@ -480,10 +478,6 @@
     <string>tcommaaccent.glif</string>
     <key>three</key>
     <string>three.glif</string>
-    <key>tilde</key>
-    <string>tilde.glif</string>
-    <key>tildecomb</key>
-    <string>tildecomb.glif</string>
     <key>trademark</key>
     <string>trademark.glif</string>
     <key>two</key>
@@ -538,8 +532,6 @@
     <string>zacute.glif</string>
     <key>zcaron</key>
     <string>zcaron.glif</string>
-    <key>zcircumflex</key>
-    <string>zcircumflex.glif</string>
     <key>zdotaccent</key>
     <string>zdotaccent.glif</string>
     <key>zero</key>
