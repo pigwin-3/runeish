@@ -6,7 +6,7 @@
   <anchor x="132" y="0" name="ogonek"/>
   <outline>
     <component base="idotless"/>
-    <component base="dotaccentcomb" xOffset="-197" yOffset="-25"/>
+    <component base="dotaccentcomb" xOffset="-9" yOffset="90"/>
   </outline>
   <lib>
     <dict>

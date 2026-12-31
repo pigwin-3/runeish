@@ -2,12 +2,8 @@
 <glyph name="gdotaccent" format="2">
   <advance width="421"/>
   <unicode hex="0121"/>
-  <anchor x="231.7869382748254" y="589.224109917259" name="_top"/>
-  <anchor x="228" y="-216" name="bottom"/>
-  <anchor x="397" y="0" name="ogonek"/>
-  <anchor x="211" y="563" name="top"/>
   <outline>
     <component base="g"/>
-    <component base="dotaccentcomb" xOffset="-86" yOffset="-22"/>
+    <component base="dotaccentcomb" xOffset="110" yOffset="93"/>
   </outline>
 </glyph>

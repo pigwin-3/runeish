@@ -1,9 +1,14 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="dotaccent" format="2">
-  <advance width="206"/>
+  <advance width="500"/>
   <unicode hex="02D9"/>
-  <anchor x="104" y="528" name="_top"/>
+  <anchor x="107" y="528" name="_top"/>
   <outline>
-    <component base="period" xScale="0.7873184594160759" yScale="0.7198241607287225" xOffset="25" yOffset="674"/>
+    <contour>
+      <point x="82" y="712" type="line"/>
+      <point x="82" y="670" type="line"/>
+      <point x="126" y="670" type="line"/>
+      <point x="126" y="712" type="line"/>
+    </contour>
   </outline>
 </glyph>
