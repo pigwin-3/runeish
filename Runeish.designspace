@@ -2777,6 +2777,22 @@
             <key>source</key>
             <string>suggested</string>
           </dict>
+          <key>zcircumflex</key>
+          <dict>
+            <key>base</key>
+            <string>z</string>
+            <key>marks</key>
+            <array>
+              <dict>
+                <key>anchor</key>
+                <string>top</string>
+                <key>glyph</key>
+                <string>circumflexcomb</string>
+              </dict>
+            </array>
+            <key>source</key>
+            <string>suggested</string>
+          </dict>
           <key>zdotaccent</key>
           <dict>
             <key>base</key>
@@ -2828,7 +2844,9 @@
           <key>gf-latin-core</key>
           <dict>
             <key>add</key>
-            <array/>
+            <array>
+              <string>ẑ</string>
+            </array>
             <key>from</key>
             <dict>
               <key>projectGlyphSet</key>

@@ -4,7 +4,7 @@
   <unicode hex="007A"/>
   <anchor x="226" y="0" name="bottom"/>
   <anchor x="399" y="0" name="ogonek"/>
-  <anchor x="226" y="510" name="top"/>
+  <anchor x="207" y="642" name="top"/>
   <outline>
     <contour>
       <point x="52" y="469" type="line"/>
