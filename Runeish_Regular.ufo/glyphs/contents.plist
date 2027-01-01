@@ -432,6 +432,8 @@
     <string>macroncomb.glif</string>
     <key>minus</key>
     <string>minus.glif</string>
+    <key>multiply</key>
+    <string>multiply.glif</string>
     <key>n</key>
     <string>n.glif</string>
     <key>nacute</key>
