@@ -2,6 +2,7 @@
 <glyph name="fehu-runic" format="2">
   <advance width="500"/>
   <unicode hex="16A0"/>
+  <image fileName="5529169e-1ae8-4a3f-97ce-ce35e64a2627.png" xScale="4.115773066518597" yScale="4.115773066518597" xOffset="-9.0" yOffset="-57.0"/>
   <outline>
   </outline>
 </glyph>
