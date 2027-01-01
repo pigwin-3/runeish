@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="thurisazThursThorn-runic" format="2">
+  <advance width="500"/>
+  <unicode hex="16A6"/>
+  <outline>
+    <contour>
+      <point x="120" y="721" type="move"/>
+      <point x="126" y="2" type="line"/>
+    </contour>
+    <contour>
+      <point x="124" y="523" type="move"/>
+      <point x="384" y="367" type="line"/>
+      <point x="126" y="199" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>xyz.fontra.glyph.source.customData</key>
+      <dict>
+        <key>xyz.dg4.stroke</key>
+        <dict>
+          <key>defaults</key>
+          <dict>
+            <key>width</key>
+            <integer>42</integer>
+          </dict>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>
