@@ -4,6 +4,6 @@
   <unicode hex="021B"/>
   <outline>
     <component base="t"/>
-    <component base="commaaccentcomb" xOffset="42" yOffset="-119"/>
+    <component base="commaaccentcomb" xOffset="61" yOffset="-114"/>
   </outline>
 </glyph>
