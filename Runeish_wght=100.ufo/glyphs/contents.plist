@@ -58,6 +58,8 @@
     <string>E_macron.glif</string>
     <key>Eogonek</key>
     <string>E_ogonek.glif</string>
+    <key>Eth</key>
+    <string>E_th.glif</string>
     <key>F</key>
     <string>F_.glif</string>
     <key>G</key>

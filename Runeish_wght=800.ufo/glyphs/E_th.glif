@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Eth" format="2">
+  <advance width="500"/>
+  <unicode hex="00D0"/>
+  <outline>
+    <component base="D"/>
+    <component base="minus" xScale="0.6356409213527618" xOffset="-36" yOffset="5"/>
+    <component base="minus" xScale="0.6356409213527618" xOffset="-36" yOffset="5"/>
+  </outline>
+</glyph>

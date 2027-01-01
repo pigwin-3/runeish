@@ -10,5 +10,13 @@
       <string>wght=200</string>
       <string>glyphs.wght=200</string>
     </array>
+    <array>
+      <string>2</string>
+      <string>glyphs.2</string>
+    </array>
+    <array>
+      <string>1</string>
+      <string>glyphs.1</string>
+    </array>
   </array>
 </plist>
