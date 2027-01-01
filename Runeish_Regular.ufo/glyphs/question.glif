@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="question" format="2">
+  <advance width="450"/>
+  <unicode hex="003F"/>
+  <outline>
+    <contour>
+      <point x="72" y="547" type="move"/>
+      <point x="228" y="696" type="line"/>
+      <point x="395" y="521" type="line"/>
+      <point x="218" y="212" type="line"/>
+    </contour>
+    <component base="period" xScale="0.9604914865397701" yScale="0.8804614208126378" xOffset="103.68657891529563" yOffset="3.967844153814843"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>xyz.fontra.glyph.source.customData</key>
+      <dict>
+        <key>xyz.dg4.stroke</key>
+        <dict>
+          <key>defaults</key>
+          <dict>
+            <key>cap</key>
+            <string>butt</string>
+            <key>width</key>
+            <integer>69</integer>
+          </dict>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>
