@@ -512,6 +512,8 @@
     <string>q.glif</string>
     <key>question</key>
     <string>question.glif</string>
+    <key>quotedbl</key>
+    <string>quotedbl.glif</string>
     <key>quotedblbase</key>
     <string>quotedblbase.glif</string>
     <key>quotedblleft</key>

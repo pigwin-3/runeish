@@ -458,6 +458,8 @@
     <string>q.glif</string>
     <key>question</key>
     <string>question.glif</string>
+    <key>quotedbl</key>
+    <string>quotedbl.glif</string>
     <key>quotedblbase</key>
     <string>quotedblbase.glif</string>
     <key>quotedblleft</key>
@@ -470,6 +472,8 @@
     <string>quoteright.glif</string>
     <key>quotesinglbase</key>
     <string>quotesinglbase.glif</string>
+    <key>quotesingle</key>
+    <string>quotesingle.glif</string>
     <key>r</key>
     <string>r.glif</string>
     <key>racute</key>
