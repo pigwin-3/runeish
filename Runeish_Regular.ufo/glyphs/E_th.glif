@@ -4,6 +4,6 @@
   <unicode hex="00D0"/>
   <outline>
     <component base="D"/>
-    <component base="hyphen" xScale="1.0513363479699018" xOffset="2.127282084511669" yOffset="61"/>
+    <component base="minus" xScale="0.6356409213527618" xOffset="-36" yOffset="5"/>
   </outline>
 </glyph>
