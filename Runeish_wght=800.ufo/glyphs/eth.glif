@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="eth" format="2">
+  <advance width="500"/>
+  <unicode hex="00F0"/>
+  <outline>
+    <contour>
+      <point x="116" y="683" type="line"/>
+      <point x="341" y="545" type="line"/>
+      <point x="421" y="325" type="line"/>
+      <point x="419" y="189" type="line"/>
+      <point x="289" y="102" type="line"/>
+      <point x="184" y="143" type="line"/>
+      <point x="168" y="253" type="line"/>
+      <point x="226" y="366" type="line"/>
+      <point x="290" y="378" type="line"/>
+      <point x="436" y="307" type="line"/>
+      <point x="488" y="415" type="line"/>
+      <point x="306" y="504" type="line"/>
+      <point x="146" y="474" type="line"/>
+      <point x="44" y="273" type="line"/>
+      <point x="74" y="57" type="line"/>
+      <point x="303" y="-32" type="line"/>
+      <point x="537" y="123" type="line"/>
+      <point x="541" y="345" type="line"/>
+      <point x="439" y="625" type="line"/>
+      <point x="178" y="785" type="line"/>
+    </contour>
+    <component base="minus" xScale="0.6475418064990013" xyScale="0.46120853298408876" yxScale="-0.48320851044952" yScale="0.6180599061540551" xOffset="294" yOffset="300"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>xyz.fontra.glyph.source.customData</key>
+      <dict>
+        <key>xyz.dg4.stroke</key>
+        <dict>
+          <key>defaults</key>
+          <dict>
+            <key>width</key>
+            <integer>120</integer>
+          </dict>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>
