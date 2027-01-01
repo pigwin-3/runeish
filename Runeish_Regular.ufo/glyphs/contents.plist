@@ -246,6 +246,8 @@
     <string>amacron.glif</string>
     <key>ampersand</key>
     <string>ampersand.glif</string>
+    <key>ansuzA-runic</key>
+    <string>ansuzA_-runic.glif</string>
     <key>aogonek</key>
     <string>aogonek.glif</string>
     <key>aring</key>

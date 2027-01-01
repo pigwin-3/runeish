@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ansuzA-runic" format="2">
+  <advance width="500"/>
+  <unicode hex="16A8"/>
+  <outline>
+    <contour>
+      <point x="195" y="0" type="line"/>
+      <point x="192" y="613" type="line"/>
+      <point x="192" y="714" type="line"/>
+      <point x="85" y="714" type="line"/>
+      <point x="72" y="499" type="line"/>
+      <point x="75" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="366" y="640" type="line"/>
+      <point x="192" y="714" type="line"/>
+      <point x="154" y="608" type="line"/>
+      <point x="330" y="535" type="line"/>
+    </contour>
+    <contour>
+      <point x="371" y="480" type="line"/>
+      <point x="172" y="564" type="line"/>
+      <point x="128" y="452" type="line"/>
+      <point x="322" y="376" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>xyz.fontra.glyph.source.customData</key>
+      <dict>
+        <key>xyz.dg4.stroke</key>
+        <dict>
+          <key>defaults</key>
+          <dict>
+            <key>width</key>
+            <integer>120</integer>
+          </dict>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>
