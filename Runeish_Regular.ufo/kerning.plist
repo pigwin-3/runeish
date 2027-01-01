@@ -52,6 +52,11 @@
       <key>J</key>
       <integer>56</integer>
     </dict>
+    <key>T</key>
+    <dict>
+      <key>e</key>
+      <integer>-104</integer>
+    </dict>
     <key>c</key>
     <dict>
       <key>d</key>
@@ -61,11 +66,18 @@
     <dict>
       <key>f</key>
       <integer>-38</integer>
+      <key>s</key>
+      <integer>-41</integer>
     </dict>
     <key>f</key>
     <dict>
       <key>g</key>
       <integer>-63</integer>
+    </dict>
+    <key>s</key>
+    <dict>
+      <key>t</key>
+      <integer>-45</integer>
     </dict>
   </dict>
 </plist>
