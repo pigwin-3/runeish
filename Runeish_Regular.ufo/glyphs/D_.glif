@@ -2,7 +2,7 @@
 <glyph name="D" format="2">
   <advance width="487"/>
   <unicode hex="0044"/>
-  <anchor x="185" y="712" name="top"/>
+  <anchor x="250" y="722" name="top"/>
   <anchor x="284" y="0" name="bottom"/>
   <anchor x="485" y="0" name="ogonek"/>
   <anchor x="280" y="757" name="top.cap"/>
@@ -10,20 +10,14 @@
     <contour>
       <point x="82" y="690" type="line"/>
       <point x="159" y="716" type="line"/>
-      <point x="159" y="0" type="line"/>
-      <point x="82" y="26" type="line"/>
-    </contour>
-    <contour>
-      <point x="82" y="690" type="line"/>
-      <point x="159" y="716" type="line"/>
-      <point x="484" y="350" type="line"/>
-      <point x="388" y="349" type="line"/>
-    </contour>
-    <contour>
-      <point x="388" y="349" type="line"/>
       <point x="485" y="350" type="line"/>
       <point x="159" y="0" type="line"/>
       <point x="82" y="26" type="line"/>
+    </contour>
+    <contour>
+      <point x="387.5400695800781" y="349.51251220703125" type="line"/>
+      <point x="159" y="604.1928100585938" type="line"/>
+      <point x="159" y="107.27777862548828" type="line"/>
     </contour>
   </outline>
 </glyph>
