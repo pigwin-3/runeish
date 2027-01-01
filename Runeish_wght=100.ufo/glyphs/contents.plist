@@ -248,6 +248,12 @@
     <string>bar.glif</string>
     <key>braceleft</key>
     <string>braceleft.glif</string>
+    <key>braceright</key>
+    <string>braceright.glif</string>
+    <key>bracketleft</key>
+    <string>bracketleft.glif</string>
+    <key>bracketright</key>
+    <string>bracketright.glif</string>
     <key>breve</key>
     <string>breve.glif</string>
     <key>brevecomb</key>
