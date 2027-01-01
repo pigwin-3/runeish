@@ -724,6 +724,8 @@
       <integer>-56</integer>
       <key>public.kern2.Z</key>
       <integer>-34</integer>
+      <key>public.kern2.a</key>
+      <integer>-23</integer>
       <key>public.kern2.c</key>
       <integer>-21</integer>
       <key>public.kern2.l</key>
@@ -1368,7 +1370,7 @@
       <key>period</key>
       <integer>-85</integer>
       <key>public.kern2.A</key>
-      <integer>-39</integer>
+      <integer>-82</integer>
       <key>public.kern2.C</key>
       <integer>-26</integer>
       <key>public.kern2.E</key>

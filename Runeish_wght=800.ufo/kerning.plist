@@ -702,7 +702,7 @@
       <key>m</key>
       <integer>18</integer>
       <key>public.kern2.A</key>
-      <integer>39</integer>
+      <integer>52</integer>
       <key>public.kern2.C</key>
       <integer>0</integer>
       <key>public.kern2.E</key>
@@ -731,6 +731,8 @@
       <integer>-15</integer>
       <key>public.kern2.Z</key>
       <integer>0</integer>
+      <key>public.kern2.a</key>
+      <integer>11</integer>
       <key>public.kern2.c</key>
       <integer>0</integer>
       <key>public.kern2.l</key>

@@ -755,6 +755,8 @@
       <integer>-133</integer>
       <key>public.kern2.Z</key>
       <integer>-7</integer>
+      <key>public.kern2.a</key>
+      <integer>0</integer>
       <key>public.kern2.c</key>
       <integer>-9</integer>
       <key>public.kern2.l</key>
