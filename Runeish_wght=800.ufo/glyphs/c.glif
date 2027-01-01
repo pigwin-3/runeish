@@ -7,19 +7,12 @@
   <anchor x="258" y="576" name="top"/>
   <outline>
     <contour>
-      <point x="456" y="512" type="line"/>
-      <point x="257" y="573" type="line"/>
-      <point x="39" y="450" type="line"/>
-      <point x="56" y="126" type="line"/>
-      <point x="259" y="-4" type="line"/>
-      <point x="284" y="3" type="line"/>
-      <point x="462" y="49" type="line"/>
-      <point x="432" y="165" type="line"/>
-      <point x="279" y="126" type="line"/>
-      <point x="172" y="194" type="line"/>
-      <point x="163" y="382" type="line"/>
-      <point x="271" y="443" type="line"/>
-      <point x="422" y="398" type="line"/>
+      <point x="439" y="455" type="move" identifier="o1HxMK8hha"/>
+      <point x="264" y="508" type="line"/>
+      <point x="101" y="416" type="line"/>
+      <point x="114" y="160" type="line"/>
+      <point x="269" y="61" type="line"/>
+      <point x="447" y="107" type="line" identifier="wv26sfOrrU"/>
     </contour>
   </outline>
   <lib>
