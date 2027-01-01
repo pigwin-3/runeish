@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="plus" format="2">
+  <advance width="530"/>
+  <unicode hex="002B"/>
+  <outline>
+    <component base="hyphen" xScale="1.7097265944808135" xOffset="-88.9901185779793" yOffset="28"/>
+    <component base="hyphen" xScale="0.0072863221416502744" xyScale="-1.8637736646377239" yxScale="0.9999933387381008" yScale="0.003407789447024698" xOffset="-38" yOffset="720"/>
+  </outline>
+</glyph>

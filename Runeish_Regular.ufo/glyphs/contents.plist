@@ -336,6 +336,8 @@
     <string>endash.glif</string>
     <key>eogonek</key>
     <string>eogonek.glif</string>
+    <key>equal</key>
+    <string>equal.glif</string>
     <key>euro</key>
     <string>euro.glif</string>
     <key>exclam</key>
@@ -370,6 +372,8 @@
     <string>grave.glif</string>
     <key>gravecomb</key>
     <string>gravecomb.glif</string>
+    <key>greater</key>
+    <string>greater.glif</string>
     <key>guilsinglleft</key>
     <string>guilsinglleft.glif</string>
     <key>guilsinglright</key>
@@ -418,6 +422,8 @@
     <string>lcaron.glif</string>
     <key>lcommaaccent</key>
     <string>lcommaaccent.glif</string>
+    <key>less</key>
+    <string>less.glif</string>
     <key>m</key>
     <string>m.glif</string>
     <key>macron</key>
@@ -476,6 +482,8 @@
     <string>periodcentered.loclC_A_T_.glif</string>
     <key>periodcentered.loclCAT.case</key>
     <string>periodcentered.loclC_A_T_.case.glif</string>
+    <key>plus</key>
+    <string>plus.glif</string>
     <key>q</key>
     <string>q.glif</string>
     <key>quotedblbase</key>
