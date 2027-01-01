@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="degree" format="2">
+  <advance width="341"/>
+  <unicode hex="00B0"/>
+  <outline>
+    <component base="ring" xScale="1.2712172480618926" yScale="1.2712172480618926" xOffset="7" yOffset="-306"/>
+  </outline>
+</glyph>
