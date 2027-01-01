@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="kauna-runic" format="2">
+  <advance width="310"/>
+  <unicode hex="16B2"/>
+  <outline>
+    <contour>
+      <point x="236" y="548" type="line"/>
+      <point x="32" y="388" type="line"/>
+      <point x="229" y="203" type="line"/>
+      <point x="311" y="291" type="line"/>
+      <point x="216" y="380" type="line"/>
+      <point x="310" y="454" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>xyz.fontra.glyph.source.customData</key>
+      <dict>
+        <key>xyz.dg4.stroke</key>
+        <dict>
+          <key>defaults</key>
+          <dict>
+            <key>width</key>
+            <integer>120</integer>
+          </dict>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>
