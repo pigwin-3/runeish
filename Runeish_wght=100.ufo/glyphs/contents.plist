@@ -268,6 +268,8 @@
     <string>cedilla.glif</string>
     <key>cedillacomb</key>
     <string>cedillacomb.glif</string>
+    <key>cent</key>
+    <string>cent.glif</string>
     <key>circumflex</key>
     <string>circumflex.glif</string>
     <key>colon</key>

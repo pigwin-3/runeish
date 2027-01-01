@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="cent" format="2">
+  <advance width="500"/>
+  <unicode hex="00A2"/>
+  <outline>
+    <contour>
+      <point x="344" y="511" type="line"/>
+      <point x="346" y="643" type="line"/>
+      <point x="226" y="645" type="line"/>
+      <point x="224" y="513" type="line"/>
+    </contour>
+    <contour>
+      <point x="222" y="12" type="line"/>
+      <point x="226" y="-123" type="line"/>
+      <point x="346" y="-119" type="line"/>
+      <point x="342" y="16" type="line"/>
+    </contour>
+    <component base="c"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>xyz.fontra.glyph.source.customData</key>
+      <dict>
+        <key>xyz.dg4.stroke</key>
+        <dict>
+          <key>defaults</key>
+          <dict>
+            <key>width</key>
+            <integer>120</integer>
+          </dict>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>
