@@ -1,20 +1,15 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="uruz-runic" format="2">
-  <advance width="560"/>
+  <advance width="587"/>
   <unicode hex="16A2"/>
   <outline>
     <contour>
       <point x="223" y="3" type="line"/>
-      <point x="216" y="610" type="line"/>
-      <point x="288" y="600" type="line"/>
-      <point x="417" y="524" type="line"/>
-      <point x="483" y="432" type="line"/>
-      <point x="500" y="0" type="line"/>
-      <point x="620" y="4" type="line"/>
-      <point x="601" y="472" type="line"/>
-      <point x="499" y="614" type="line"/>
-      <point x="328" y="716" type="line"/>
-      <point x="94" y="748" type="line"/>
+      <point x="218" y="443" type="line"/>
+      <point x="480" y="-1" type="line"/>
+      <point x="584" y="31" type="line"/>
+      <point x="207" y="708" type="line"/>
+      <point x="95" y="678" type="line"/>
       <point x="103" y="1" type="line"/>
     </contour>
   </outline>
@@ -26,6 +21,8 @@
         <dict>
           <key>defaults</key>
           <dict>
+            <key>miterLimit</key>
+            <integer>2</integer>
             <key>width</key>
             <integer>120</integer>
           </dict>

@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="thurisazThursThorn-runic" format="2">
+  <advance width="500"/>
+  <unicode hex="16A6"/>
+  <image fileName="08a396b7-260e-47ca-9f1c-e6a2c808297e.png" xScale="6.0038849247829855" yScale="6.003884924782985" xOffset="109.0"/>
+  <outline>
+    <contour>
+      <point x="120" y="721" type="move"/>
+      <point x="126" y="2" type="line"/>
+    </contour>
+  </outline>
+</glyph>
