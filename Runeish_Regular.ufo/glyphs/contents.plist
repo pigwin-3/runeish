@@ -346,6 +346,8 @@
     <string>exclam.vert.glif</string>
     <key>exclamdouble</key>
     <string>exclamdouble.glif</string>
+    <key>exclamdown</key>
+    <string>exclamdown.glif</string>
     <key>exclamsmall</key>
     <string>exclamsmall.glif</string>
     <key>f</key>

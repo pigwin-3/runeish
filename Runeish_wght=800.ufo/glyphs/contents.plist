@@ -302,6 +302,10 @@
     <string>eogonek.glif</string>
     <key>euro</key>
     <string>euro.glif</string>
+    <key>exclam</key>
+    <string>exclam.glif</string>
+    <key>exclamdown</key>
+    <string>exclamdown.glif</string>
     <key>f</key>
     <string>f.glif</string>
     <key>five</key>
