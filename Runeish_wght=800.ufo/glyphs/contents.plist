@@ -454,6 +454,8 @@
     <string>rcaron.glif</string>
     <key>ring</key>
     <string>ring.glif</string>
+    <key>ringcomb</key>
+    <string>ringcomb.glif</string>
     <key>s</key>
     <string>s.glif</string>
     <key>sacute</key>
