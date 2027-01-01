@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="parenleft" format="2">
+  <advance width="369"/>
+  <unicode hex="0028"/>
+  <outline>
+    <contour>
+      <point x="283" y="795" type="line"/>
+      <point x="111" y="624" type="line"/>
+      <point x="54" y="383" type="line"/>
+      <point x="54" y="206" type="line"/>
+      <point x="102" y="-12" type="line"/>
+      <point x="303" y="-226" type="line"/>
+      <point x="339" y="-143" type="line"/>
+      <point x="214" y="38" type="line"/>
+      <point x="174" y="220" type="line"/>
+      <point x="174" y="369" type="line"/>
+      <point x="221" y="570" type="line"/>
+      <point x="335" y="708" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>xyz.fontra.glyph.source.customData</key>
+      <dict>
+        <key>xyz.dg4.stroke</key>
+        <dict>
+          <key>defaults</key>
+          <dict>
+            <key>width</key>
+            <integer>120</integer>
+          </dict>
+          <key>points</key>
+          <dict>
+            <key>k6ZLXPEHO7</key>
+            <dict>
+              <key>width</key>
+              <real>119.13</real>
+            </dict>
+            <key>pQ9HCOT4Ka</key>
+            <dict>
+              <key>width</key>
+              <real>108.8</real>
+            </dict>
+          </dict>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>
