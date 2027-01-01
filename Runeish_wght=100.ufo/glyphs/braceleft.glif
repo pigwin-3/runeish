@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="braceleft" format="2">
+  <advance width="500"/>
+  <unicode hex="007B"/>
+  <outline>
+    <contour>
+      <point x="316" y="-197" type="move"/>
+      <point x="246" y="-168" type="line"/>
+      <point x="181" y="-75" type="line"/>
+      <point x="175" y="183" type="line"/>
+      <point x="113" y="252" type="line"/>
+      <point x="36" y="279" type="line"/>
+      <point x="123" y="314" type="line"/>
+      <point x="172" y="391" type="line"/>
+      <point x="184" y="629" type="line"/>
+      <point x="245" y="718" type="line"/>
+      <point x="315" y="754" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>xyz.fontra.glyph.source.customData</key>
+      <dict>
+        <key>xyz.dg4.stroke</key>
+        <dict>
+          <key>defaults</key>
+          <dict>
+            <key>miterLimit</key>
+            <integer>2</integer>
+            <key>width</key>
+            <integer>42</integer>
+          </dict>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>
