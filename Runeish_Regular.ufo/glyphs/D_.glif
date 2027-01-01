@@ -10,18 +10,18 @@
     <contour>
       <point x="82" y="690" type="line"/>
       <point x="159" y="716" type="line"/>
-      <point x="159" y="0" type="line"/>
-      <point x="82" y="26" type="line"/>
-    </contour>
-    <contour>
-      <point x="82" y="690" type="line"/>
-      <point x="159" y="716" type="line"/>
       <point x="484" y="350" type="line"/>
       <point x="388" y="349" type="line"/>
     </contour>
     <contour>
       <point x="388" y="349" type="line"/>
       <point x="485" y="350" type="line"/>
+      <point x="159" y="0" type="line"/>
+      <point x="82" y="26" type="line"/>
+    </contour>
+    <contour>
+      <point x="82" y="690" type="line"/>
+      <point x="159" y="716" type="line"/>
       <point x="159" y="0" type="line"/>
       <point x="82" y="26" type="line"/>
     </contour>
