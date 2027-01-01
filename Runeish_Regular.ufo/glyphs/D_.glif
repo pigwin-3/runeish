@@ -8,22 +8,22 @@
   <anchor x="280" y="757" name="top.cap"/>
   <outline>
     <contour>
-      <point x="82" y="690" type="line"/>
-      <point x="159" y="716" type="line"/>
-      <point x="484" y="350" type="line"/>
-      <point x="388" y="349" type="line"/>
+      <point x="82" y="26" type="line"/>
+      <point x="159" y="0" type="line"/>
+      <point x="484" y="366" type="line"/>
+      <point x="388" y="367" type="line"/>
     </contour>
     <contour>
-      <point x="388" y="349" type="line"/>
-      <point x="485" y="350" type="line"/>
-      <point x="159" y="0" type="line"/>
-      <point x="82" y="26" type="line"/>
+      <point x="388" y="367" type="line"/>
+      <point x="485" y="366" type="line"/>
+      <point x="159" y="716" type="line"/>
+      <point x="82" y="690" type="line"/>
     </contour>
     <contour>
-      <point x="82" y="690" type="line"/>
-      <point x="159" y="716" type="line"/>
-      <point x="159" y="0" type="line"/>
       <point x="82" y="26" type="line"/>
+      <point x="159" y="0" type="line"/>
+      <point x="159" y="716" type="line"/>
+      <point x="82" y="690" type="line"/>
     </contour>
   </outline>
 </glyph>
