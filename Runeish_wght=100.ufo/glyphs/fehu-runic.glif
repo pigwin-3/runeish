@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="fehu-runic" format="2">
+  <advance width="500"/>
+  <unicode hex="16A0"/>
+  <outline>
+    <contour>
+      <point x="113" y="709" type="line"/>
+      <point x="113" y="6" type="line"/>
+      <point x="155" y="6" type="line"/>
+      <point x="155" y="709" type="line"/>
+    </contour>
+    <contour>
+      <point x="400" y="713" type="line"/>
+      <point x="116" y="422" type="line"/>
+      <point x="146" y="392" type="line"/>
+      <point x="446" y="712" type="line"/>
+    </contour>
+    <contour>
+      <point x="405" y="528" type="line"/>
+      <point x="119" y="240" type="line"/>
+      <point x="149" y="210" type="line"/>
+      <point x="446" y="515" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>xyz.fontra.glyph.source.customData</key>
+      <dict>
+        <key>xyz.dg4.stroke</key>
+        <dict>
+          <key>defaults</key>
+          <dict>
+            <key>width</key>
+            <integer>42</integer>
+          </dict>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>
