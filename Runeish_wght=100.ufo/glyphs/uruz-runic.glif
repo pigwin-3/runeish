@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uruz-runic" format="2">
+  <advance width="560"/>
+  <unicode hex="16A2"/>
+  <outline>
+    <contour>
+      <point x="154" y="2" type="line"/>
+      <point x="146" y="655" type="line"/>
+      <point x="272" y="638" type="line"/>
+      <point x="415" y="553" type="line"/>
+      <point x="493" y="445" type="line"/>
+      <point x="511" y="1" type="line"/>
+      <point x="553" y="3" type="line"/>
+      <point x="535" y="459" type="line"/>
+      <point x="443" y="585" type="line"/>
+      <point x="286" y="678" type="line"/>
+      <point x="104" y="703" type="line"/>
+      <point x="112" y="2" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>xyz.fontra.glyph.source.customData</key>
+      <dict>
+        <key>xyz.dg4.stroke</key>
+        <dict>
+          <key>defaults</key>
+          <dict>
+            <key>width</key>
+            <integer>42</integer>
+          </dict>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>
