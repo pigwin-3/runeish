@@ -87,6 +87,8 @@
       <integer>-57</integer>
       <key>public.kern2.Z</key>
       <integer>-66</integer>
+      <key>public.kern2.a</key>
+      <integer>-30</integer>
       <key>public.kern2.z</key>
       <integer>-28</integer>
     </dict>
@@ -119,12 +121,19 @@
       <integer>-10</integer>
       <key>public.kern2.R</key>
       <integer>-10</integer>
+      <key>public.kern2.a</key>
+      <integer>-17</integer>
       <key>public.kern2.e</key>
       <integer>0</integer>
       <key>public.kern2.o</key>
       <integer>-5</integer>
       <key>public.kern2.y</key>
       <integer>0</integer>
+    </dict>
+    <key>H</key>
+    <dict>
+      <key>J</key>
+      <integer>28</integer>
     </dict>
     <key>J</key>
     <dict>
@@ -134,6 +143,10 @@
       <integer>0</integer>
       <key>public.kern2.S</key>
       <integer>0</integer>
+      <key>public.kern2.a</key>
+      <integer>0</integer>
+      <key>public.kern2.e</key>
+      <integer>15</integer>
     </dict>
     <key>M</key>
     <dict>
@@ -360,6 +373,8 @@
       <integer>-28</integer>
       <key>f</key>
       <integer>0</integer>
+      <key>public.kern2.a</key>
+      <integer>0</integer>
       <key>public.kern2.g</key>
       <integer>0</integer>
       <key>public.kern2.s</key>
@@ -452,6 +467,8 @@
       <integer>-13</integer>
       <key>period</key>
       <integer>-33</integer>
+      <key>public.kern2.a</key>
+      <integer>-12</integer>
       <key>public.kern2.e</key>
       <integer>-8</integer>
       <key>public.kern2.g</key>
@@ -578,6 +595,8 @@
       <integer>-39</integer>
       <key>period</key>
       <integer>-21</integer>
+      <key>public.kern2.a</key>
+      <integer>-14</integer>
       <key>public.kern2.g</key>
       <integer>0</integer>
       <key>public.kern2.w</key>
@@ -814,6 +833,8 @@
       <integer>-3</integer>
       <key>public.kern2.T</key>
       <integer>0</integer>
+      <key>public.kern2.a</key>
+      <integer>-16</integer>
       <key>public.kern2.c</key>
       <integer>-9</integer>
       <key>public.kern2.e</key>
@@ -827,6 +848,8 @@
     </dict>
     <key>public.kern1.G</key>
     <dict>
+      <key>J</key>
+      <integer>32</integer>
       <key>public.kern2.I</key>
       <integer>0</integer>
       <key>public.kern2.e</key>
@@ -1212,6 +1235,8 @@
       <integer>0</integer>
       <key>public.kern2.Z</key>
       <integer>-11</integer>
+      <key>public.kern2.a</key>
+      <integer>-8</integer>
       <key>public.kern2.c</key>
       <integer>0</integer>
       <key>public.kern2.n</key>
@@ -1422,6 +1447,8 @@
       <integer>-16</integer>
       <key>oe</key>
       <integer>-16</integer>
+      <key>public.kern2.a</key>
+      <integer>0</integer>
       <key>public.kern2.c</key>
       <integer>-5</integer>
       <key>public.kern2.e</key>
@@ -1437,6 +1464,8 @@
       <integer>-14</integer>
       <key>hyphen</key>
       <integer>-16</integer>
+      <key>public.kern2.a</key>
+      <integer>-1</integer>
       <key>public.kern2.c</key>
       <integer>0</integer>
       <key>public.kern2.e</key>
@@ -1462,6 +1491,8 @@
       <integer>-4</integer>
       <key>period</key>
       <integer>-9</integer>
+      <key>public.kern2.a</key>
+      <integer>-12</integer>
       <key>public.kern2.c</key>
       <integer>-7</integer>
       <key>public.kern2.e</key>
@@ -1522,6 +1553,8 @@
     <dict>
       <key>d</key>
       <integer>-4</integer>
+      <key>public.kern2.a</key>
+      <integer>0</integer>
       <key>public.kern2.c</key>
       <integer>0</integer>
       <key>public.kern2.e</key>
@@ -1542,6 +1575,8 @@
       <integer>-13</integer>
       <key>period</key>
       <integer>-34</integer>
+      <key>public.kern2.a</key>
+      <integer>-16</integer>
       <key>public.kern2.s</key>
       <integer>-3</integer>
     </dict>
@@ -1588,6 +1623,8 @@
       <integer>29</integer>
       <key>d</key>
       <integer>0</integer>
+      <key>public.kern2.a</key>
+      <integer>0</integer>
       <key>public.kern2.c</key>
       <integer>0</integer>
       <key>public.kern2.e</key>
@@ -1609,6 +1646,8 @@
       <integer>-12</integer>
       <key>period</key>
       <integer>-34</integer>
+      <key>public.kern2.a</key>
+      <integer>-11</integer>
       <key>public.kern2.e</key>
       <integer>-7</integer>
       <key>public.kern2.o</key>
@@ -1626,6 +1665,8 @@
       <integer>-9</integer>
       <key>period</key>
       <integer>-30</integer>
+      <key>public.kern2.a</key>
+      <integer>-13</integer>
       <key>public.kern2.s</key>
       <integer>0</integer>
     </dict>
@@ -1635,6 +1676,8 @@
       <integer>-20</integer>
       <key>hyphen</key>
       <integer>-26</integer>
+      <key>public.kern2.a</key>
+      <integer>-16</integer>
       <key>public.kern2.c</key>
       <integer>-11</integer>
       <key>public.kern2.e</key>
