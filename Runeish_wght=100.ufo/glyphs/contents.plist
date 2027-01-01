@@ -294,6 +294,8 @@
     <string>d.glif</string>
     <key>dcaron</key>
     <string>dcaron.glif</string>
+    <key>dcroat</key>
+    <string>dcroat.glif</string>
     <key>dieresis</key>
     <string>dieresis.glif</string>
     <key>divide</key>

@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dcroat" format="2">
+  <advance width="560"/>
+  <unicode hex="0111"/>
+  <outline>
+    <component base="d"/>
+    <component base="minus" xScale="0.6705969358903904" xOffset="234" yOffset="281"/>
+  </outline>
+</glyph>
