@@ -13,7 +13,7 @@
       <point x="229" y="745" type="line"/>
       <point x="48" y="572" type="line"/>
     </contour>
-    <component base="period" xScale="0.9604914865397701" yScale="0.8804614208126378" xOffset="103.68657891529563" yOffset="3.967844153814843"/>
+    <component base="period" xScale="0.9473219820530269" yScale="0.8087382733002205" xOffset="106.13610674982985" yOffset="4.302552175539461"/>
   </outline>
   <lib>
     <dict>
