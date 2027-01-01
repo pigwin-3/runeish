@@ -4,23 +4,38 @@
   <unicode hex="00E6"/>
   <outline>
     <contour>
-      <point x="89" y="437" type="move"/>
-      <point x="213" y="500" type="line"/>
-      <point x="330" y="421" type="line"/>
-      <point x="326" y="111" type="line"/>
-      <point x="191" y="39" type="line"/>
-      <point x="68" y="141" type="line"/>
-      <point x="162" y="275" type="line"/>
-      <point x="609" y="277" type="line"/>
-      <point x="525" y="487" type="line"/>
-      <point x="418" y="473" type="line"/>
-      <point x="330" y="420" type="line"/>
+      <point x="116" y="384" type="line"/>
+      <point x="209" y="431" type="line"/>
+      <point x="270" y="389" type="line"/>
+      <point x="266" y="147" type="line"/>
+      <point x="198" y="111" type="line"/>
+      <point x="149" y="152" type="line"/>
+      <point x="193" y="215" type="line"/>
+      <point x="697" y="217" type="line"/>
+      <point x="563" y="553" type="line"/>
+      <point x="398" y="531" type="line"/>
+      <point x="299" y="471" type="line"/>
+      <point x="361" y="369" type="line"/>
+      <point x="438" y="415" type="line"/>
+      <point x="487" y="421" type="line"/>
+      <point x="521" y="337" type="line"/>
+      <point x="131" y="335" type="line"/>
+      <point x="-13" y="130" type="line"/>
+      <point x="184" y="-33" type="line"/>
+      <point x="386" y="75" type="line"/>
+      <point x="390" y="453" type="line"/>
+      <point x="217" y="569" type="line"/>
+      <point x="62" y="490" type="line"/>
     </contour>
     <contour>
-      <point x="607" y="86" type="move"/>
-      <point x="511" y="34" type="line"/>
-      <point x="385" y="75" type="line"/>
-      <point x="327" y="170" type="line"/>
+      <point x="578" y="139" type="line"/>
+      <point x="505" y="99" type="line"/>
+      <point x="425" y="125" type="line"/>
+      <point x="378" y="201" type="line"/>
+      <point x="276" y="139" type="line"/>
+      <point x="345" y="25" type="line"/>
+      <point x="517" y="-31" type="line"/>
+      <point x="636" y="33" type="line"/>
     </contour>
   </outline>
   <lib>

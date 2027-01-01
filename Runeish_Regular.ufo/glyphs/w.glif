@@ -7,15 +7,188 @@
   <anchor x="366" y="510" name="top"/>
   <outline>
     <contour>
-      <point x="670" y="529" type="move"/>
-      <point x="514" y="66" type="line"/>
-      <point x="362" y="442" type="line"/>
-      <point x="215" y="67" type="line"/>
-      <point x="61" y="530" type="line"/>
+      <point x="637" y="540" type="line"/>
+      <point x="511" y="165" type="line"/>
+      <point x="362" y="535" type="line"/>
+      <point x="218" y="168" type="line"/>
+      <point x="94" y="541" type="line"/>
+      <point x="28" y="519" type="line"/>
+      <point x="212" y="-34" type="line"/>
+      <point x="362" y="349" type="line"/>
+      <point x="517" y="-33" type="line"/>
+      <point x="703" y="518" type="line"/>
     </contour>
   </outline>
   <lib>
     <dict>
+      <key>xyz.fontra.customData</key>
+      <dict>
+        <key>xyz.dg4.stroke.built</key>
+        <dict>
+          <key>5e77723e</key>
+          <dict>
+            <key>contours</key>
+            <array>
+              <dict>
+                <key>isClosed</key>
+                <false/>
+                <key>points</key>
+                <array>
+                  <dict>
+                    <key>x</key>
+                    <integer>670</integer>
+                    <key>y</key>
+                    <integer>529</integer>
+                  </dict>
+                  <dict>
+                    <key>x</key>
+                    <integer>514</integer>
+                    <key>y</key>
+                    <integer>66</integer>
+                  </dict>
+                  <dict>
+                    <key>x</key>
+                    <integer>362</integer>
+                    <key>y</key>
+                    <integer>442</integer>
+                  </dict>
+                  <dict>
+                    <key>x</key>
+                    <integer>215</integer>
+                    <key>y</key>
+                    <integer>67</integer>
+                  </dict>
+                  <dict>
+                    <key>x</key>
+                    <integer>61</integer>
+                    <key>y</key>
+                    <integer>530</integer>
+                  </dict>
+                </array>
+              </dict>
+            </array>
+            <key>outlines</key>
+            <dict>
+              <key>count</key>
+              <integer>1</integer>
+              <key>shape</key>
+              <string>58019047</string>
+              <key>x</key>
+              <integer>637</integer>
+              <key>y</key>
+              <integer>540</integer>
+            </dict>
+          </dict>
+          <key>::fontra001</key>
+          <dict>
+            <key>contours</key>
+            <array>
+              <dict>
+                <key>isClosed</key>
+                <false/>
+                <key>points</key>
+                <array>
+                  <dict>
+                    <key>x</key>
+                    <integer>670</integer>
+                    <key>y</key>
+                    <integer>529</integer>
+                  </dict>
+                  <dict>
+                    <key>x</key>
+                    <integer>514</integer>
+                    <key>y</key>
+                    <integer>66</integer>
+                  </dict>
+                  <dict>
+                    <key>x</key>
+                    <integer>362</integer>
+                    <key>y</key>
+                    <integer>442</integer>
+                  </dict>
+                  <dict>
+                    <key>x</key>
+                    <integer>215</integer>
+                    <key>y</key>
+                    <integer>67</integer>
+                  </dict>
+                  <dict>
+                    <key>x</key>
+                    <integer>61</integer>
+                    <key>y</key>
+                    <integer>530</integer>
+                  </dict>
+                </array>
+              </dict>
+            </array>
+            <key>outlines</key>
+            <dict>
+              <key>count</key>
+              <integer>1</integer>
+              <key>shape</key>
+              <string>57610708</string>
+              <key>x</key>
+              <integer>650</integer>
+              <key>y</key>
+              <integer>536</integer>
+            </dict>
+          </dict>
+          <key>::fontra002</key>
+          <dict>
+            <key>contours</key>
+            <array>
+              <dict>
+                <key>isClosed</key>
+                <false/>
+                <key>points</key>
+                <array>
+                  <dict>
+                    <key>x</key>
+                    <integer>670</integer>
+                    <key>y</key>
+                    <integer>529</integer>
+                  </dict>
+                  <dict>
+                    <key>x</key>
+                    <integer>514</integer>
+                    <key>y</key>
+                    <integer>66</integer>
+                  </dict>
+                  <dict>
+                    <key>x</key>
+                    <integer>362</integer>
+                    <key>y</key>
+                    <integer>442</integer>
+                  </dict>
+                  <dict>
+                    <key>x</key>
+                    <integer>215</integer>
+                    <key>y</key>
+                    <integer>67</integer>
+                  </dict>
+                  <dict>
+                    <key>x</key>
+                    <integer>61</integer>
+                    <key>y</key>
+                    <integer>530</integer>
+                  </dict>
+                </array>
+              </dict>
+            </array>
+            <key>outlines</key>
+            <dict>
+              <key>count</key>
+              <integer>1</integer>
+              <key>shape</key>
+              <string>2e4e2602</string>
+              <key>x</key>
+              <integer>613</integer>
+              <key>y</key>
+              <integer>548</integer>
+            </dict>
+          </dict>
+        </dict>
+      </dict>
       <key>xyz.fontra.glyph.source.customData</key>
       <dict>
         <key>xyz.dg4.stroke</key>

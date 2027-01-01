@@ -4,21 +4,36 @@
   <unicode hex="1E9E"/>
   <outline>
     <contour>
-      <point x="109" y="3" type="move"/>
-      <point x="112" y="487" type="line"/>
-      <point x="157" y="658" type="line"/>
-      <point x="286" y="711" type="line"/>
-      <point x="419" y="673" type="line"/>
-      <point x="485" y="608" type="line"/>
-      <point x="311" y="389" type="line"/>
-      <point x="393" y="389" type="line"/>
-      <point x="477" y="358" type="line"/>
-      <point x="541" y="309" type="line"/>
-      <point x="582" y="217" type="line"/>
-      <point x="541" y="74" type="line"/>
-      <point x="437" y="6" type="line"/>
-      <point x="325" y="8" type="line"/>
-      <point x="244" y="26" type="line"/>
+      <point x="130" y="3" type="line"/>
+      <point x="133" y="484" type="line"/>
+      <point x="175" y="643" type="line"/>
+      <point x="287" y="689" type="line"/>
+      <point x="408" y="654" type="line"/>
+      <point x="457" y="606" type="line"/>
+      <point x="267" y="368" type="line"/>
+      <point x="389" y="368" type="line"/>
+      <point x="467" y="339" type="line"/>
+      <point x="524" y="296" type="line"/>
+      <point x="560" y="215" type="line"/>
+      <point x="523" y="87" type="line"/>
+      <point x="431" y="27" type="line"/>
+      <point x="327" y="29" type="line"/>
+      <point x="249" y="46" type="line"/>
+      <point x="239" y="6" type="line"/>
+      <point x="323" y="-13" type="line"/>
+      <point x="443" y="-15" type="line"/>
+      <point x="559" y="61" type="line"/>
+      <point x="604" y="219" type="line"/>
+      <point x="558" y="322" type="line"/>
+      <point x="487" y="377" type="line"/>
+      <point x="397" y="410" type="line"/>
+      <point x="355" y="410" type="line"/>
+      <point x="513" y="610" type="line"/>
+      <point x="430" y="692" type="line"/>
+      <point x="285" y="733" type="line"/>
+      <point x="139" y="673" type="line"/>
+      <point x="91" y="490" type="line"/>
+      <point x="88" y="3" type="line"/>
     </contour>
   </outline>
   <lib>

@@ -4,12 +4,20 @@
   <unicode hex="0038"/>
   <outline>
     <contour>
-      <point x="280" y="659" type="line" identifier="cgGBdzjUb2"/>
-      <point x="451" y="508" type="line" identifier="AMjKfVudVN"/>
-      <point x="95" y="207" type="line" identifier="WOf64t42WF"/>
-      <point x="268" y="58" type="line" identifier="7QwknGXbZK"/>
-      <point x="473" y="209" type="line" identifier="mUrqDEtvdE"/>
-      <point x="97" y="520" type="line" identifier="Y8YnJ7M1ur"/>
+      <point x="277" y="581" type="line"/>
+      <point x="359" y="509" type="line"/>
+      <point x="3" y="207" type="line"/>
+      <point x="265" y="-19" type="line"/>
+      <point x="570" y="206" type="line"/>
+      <point x="194" y="518" type="line"/>
+    </contour>
+    <contour>
+      <point x="283" y="737" type="line"/>
+      <point x="0" y="522" type="line"/>
+      <point x="376" y="212" type="line"/>
+      <point x="271" y="135" type="line"/>
+      <point x="187" y="207" type="line"/>
+      <point x="543" y="507" type="line"/>
     </contour>
   </outline>
   <lib>
