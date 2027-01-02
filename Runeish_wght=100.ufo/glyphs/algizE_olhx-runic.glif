@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="algizEolhx-runic" format="2">
+  <advance width="600"/>
+  <unicode hex="16C9"/>
+  <outline>
+    <contour>
+      <point x="281" y="714" type="line"/>
+      <point x="286" y="-1" type="line"/>
+      <point x="328" y="-1" type="line"/>
+      <point x="323" y="714" type="line"/>
+    </contour>
+    <contour>
+      <point x="30" y="702" type="line"/>
+      <point x="283" y="349" type="line"/>
+      <point x="317" y="373" type="line"/>
+      <point x="64" y="726" type="line"/>
+      <point x="30" y="702" type="line"/>
+      <point x="283" y="349" type="line"/>
+      <point x="317" y="373" type="line"/>
+      <point x="64" y="726" type="line"/>
+    </contour>
+    <contour>
+      <point x="324" y="349" type="line"/>
+      <point x="577" y="702" type="line"/>
+      <point x="543" y="726" type="line"/>
+      <point x="290" y="373" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>xyz.fontra.glyph.source.customData</key>
+      <dict>
+        <key>xyz.dg4.stroke</key>
+        <dict>
+          <key>defaults</key>
+          <dict>
+            <key>width</key>
+            <integer>42</integer>
+          </dict>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>
