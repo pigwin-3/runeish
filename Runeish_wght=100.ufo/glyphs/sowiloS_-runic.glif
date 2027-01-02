@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="sowiloS-runic" format="2">
+  <advance width="500"/>
+  <unicode hex="16CA"/>
+  <outline>
+    <contour>
+      <point x="266" y="717" type="line"/>
+      <point x="61" y="529" type="line"/>
+      <point x="246" y="364" type="line"/>
+      <point x="60" y="179" type="line"/>
+      <point x="254" y="-2" type="line"/>
+      <point x="284" y="17" type="line"/>
+      <point x="120" y="179" type="line"/>
+      <point x="308" y="366" type="line"/>
+      <point x="123" y="531" type="line"/>
+      <point x="296" y="697" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>xyz.fontra.glyph.source.customData</key>
+      <dict>
+        <key>xyz.dg4.stroke</key>
+        <dict>
+          <key>defaults</key>
+          <dict>
+            <key>width</key>
+            <integer>42</integer>
+          </dict>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>
