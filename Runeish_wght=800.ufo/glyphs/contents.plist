@@ -370,6 +370,8 @@
     <string>greater.glif</string>
     <key>h</key>
     <string>h.glif</string>
+    <key>hagallHLongBranch-runic</key>
+    <string>hagallH_L_ongB_ranch-runic.glif</string>
     <key>haglazH-runic</key>
     <string>haglazH_-runic.glif</string>
     <key>hbar</key>
@@ -548,6 +550,8 @@
     <string>semicolon.glif</string>
     <key>seven</key>
     <string>seven.glif</string>
+    <key>sigelLongBranchSol-runic</key>
+    <string>sigelL_ongB_ranchS_ol-runic.glif</string>
     <key>six</key>
     <string>six.glif</string>
     <key>slash</key>

@@ -240,6 +240,8 @@
     <string>adieresis.glif</string>
     <key>ae</key>
     <string>ae.glif</string>
+    <key>aeLongBranchAr-runic</key>
+    <string>aeL_ongB_ranchA_r-runic.glif</string>
     <key>agrave</key>
     <string>agrave.glif</string>
     <key>algizEolhx-runic</key>
@@ -418,6 +420,8 @@
     <string>guilsinglright.glif</string>
     <key>h</key>
     <string>h.glif</string>
+    <key>hagallHLongBranch-runic</key>
+    <string>hagallH_L_ongB_ranch-runic.glif</string>
     <key>haglazH-runic</key>
     <string>haglazH_-runic.glif</string>
     <key>hbar</key>
@@ -480,6 +484,8 @@
     <string>less.glif</string>
     <key>m</key>
     <string>m.glif</string>
+    <key>mLongBranchMadr-runic</key>
+    <string>mL_ongB_ranchM_adr-runic.glif</string>
     <key>macron</key>
     <string>macron.glif</string>
     <key>macroncomb</key>
@@ -602,6 +608,8 @@
     <string>semicolon.glif</string>
     <key>seven</key>
     <string>seven.glif</string>
+    <key>sigelLongBranchSol-runic</key>
+    <string>sigelL_ongB_ranchS_ol-runic.glif</string>
     <key>six</key>
     <string>six.glif</string>
     <key>slash</key>
@@ -680,6 +688,8 @@
     <string>ydieresis.glif</string>
     <key>ygrave</key>
     <string>ygrave.glif</string>
+    <key>yrLongBranch-runic</key>
+    <string>yrL_ongB_ranch-runic.glif</string>
     <key>z</key>
     <string>z.glif</string>
     <key>zacute</key>

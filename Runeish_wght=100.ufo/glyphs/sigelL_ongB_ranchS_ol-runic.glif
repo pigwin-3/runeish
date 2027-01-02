@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="sigelLongBranchSol-runic" format="2">
+  <advance width="530"/>
+  <unicode hex="16CB"/>
+  <outline>
+    <contour>
+      <point x="118" y="715" type="line"/>
+      <point x="118" y="177" type="line"/>
+      <point x="462" y="450" type="line"/>
+      <point x="462" y="-1" type="line"/>
+      <point x="503" y="-1" type="line"/>
+      <point x="503" y="534" type="line"/>
+      <point x="159" y="261" type="line"/>
+      <point x="159" y="715" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>xyz.fontra.glyph.source.customData</key>
+      <dict>
+        <key>xyz.dg4.stroke</key>
+        <dict>
+          <key>defaults</key>
+          <dict>
+            <key>width</key>
+            <integer>41</integer>
+          </dict>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

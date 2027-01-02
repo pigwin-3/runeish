@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hagallHLongBranch-runic" format="2">
+  <advance width="500"/>
+  <unicode hex="16BC"/>
+  <outline>
+    <contour>
+      <point x="228" y="712" type="line"/>
+      <point x="231" y="0" type="line"/>
+      <point x="273" y="0" type="line"/>
+      <point x="270" y="712" type="line"/>
+    </contour>
+    <contour>
+      <point x="48" y="464" type="line"/>
+      <point x="441" y="202" type="line"/>
+      <point x="465" y="236" type="line"/>
+      <point x="72" y="498" type="line"/>
+    </contour>
+    <contour>
+      <point x="439" y="502" type="line"/>
+      <point x="46" y="237" type="line"/>
+      <point x="70" y="203" type="line"/>
+      <point x="463" y="468" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>xyz.fontra.glyph.source.customData</key>
+      <dict>
+        <key>xyz.dg4.stroke</key>
+        <dict>
+          <key>defaults</key>
+          <dict>
+            <key>width</key>
+            <integer>42</integer>
+          </dict>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>
