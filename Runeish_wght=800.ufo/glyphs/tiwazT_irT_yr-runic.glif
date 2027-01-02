@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tiwazTirTyr-runic" format="2">
+  <advance width="520"/>
+  <unicode hex="16CF"/>
+  <outline>
+    <contour>
+      <point x="320" y="0" type="line"/>
+      <point x="315" y="696" type="line"/>
+      <point x="195" y="696" type="line"/>
+      <point x="200" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="57" y="539" type="line"/>
+      <point x="254" y="630" type="line"/>
+      <point x="454" y="532" type="line"/>
+      <point x="506" y="640" type="line"/>
+      <point x="256" y="762" type="line"/>
+      <point x="7" y="649" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>xyz.fontra.glyph.source.customData</key>
+      <dict>
+        <key>xyz.dg4.stroke</key>
+        <dict>
+          <key>defaults</key>
+          <dict>
+            <key>width</key>
+            <integer>120</integer>
+          </dict>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>
