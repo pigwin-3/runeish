@@ -680,7 +680,7 @@
     <key>mLongBranchMadr-runic</key>
     <dict>
       <key>yrLongBranch-runic</key>
-      <integer>-123</integer>
+      <integer>-60</integer>
     </dict>
     <key>ntilde</key>
     <dict>
@@ -1940,7 +1940,7 @@
     <key>yrLongBranch-runic</key>
     <dict>
       <key>mLongBranchMadr-runic</key>
-      <integer>-123</integer>
+      <integer>-71</integer>
     </dict>
   </dict>
 </plist>

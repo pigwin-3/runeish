@@ -482,6 +482,8 @@
     <string>oslash.glif</string>
     <key>ossOLongBranch-runic</key>
     <string>ossO_L_ongB_ranch-runic.glif</string>
+    <key>ossOShortTwig-runic</key>
+    <string>ossO_S_hortT_wig-runic.glif</string>
     <key>othalanEthelO-runic</key>
     <string>othalanE_thelO_-runic.glif</string>
     <key>otilde</key>

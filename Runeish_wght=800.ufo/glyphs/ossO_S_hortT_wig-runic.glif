@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ossOShortTwig-runic" format="2">
+  <advance width="380"/>
+  <unicode hex="16AD"/>
+  <outline>
+    <contour>
+      <point x="78" y="714" type="line"/>
+      <point x="82" y="-1" type="line"/>
+      <point x="202" y="-1" type="line"/>
+      <point x="198" y="714" type="line"/>
+    </contour>
+    <contour>
+      <point x="367" y="402" type="line"/>
+      <point x="169" y="509" type="line"/>
+      <point x="111" y="403" type="line"/>
+      <point x="309" y="296" type="line"/>
+    </contour>
+    <contour>
+      <point x="367" y="228" type="line"/>
+      <point x="169" y="335" type="line"/>
+      <point x="111" y="229" type="line"/>
+      <point x="309" y="122" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>xyz.fontra.glyph.source.customData</key>
+      <dict>
+        <key>xyz.dg4.stroke</key>
+        <dict>
+          <key>defaults</key>
+          <dict>
+            <key>width</key>
+            <integer>120</integer>
+          </dict>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>
