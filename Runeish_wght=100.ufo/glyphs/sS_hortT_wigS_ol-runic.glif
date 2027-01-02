@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="sShortTwigSol-runic" format="2">
+  <advance width="225"/>
+  <unicode hex="16CC"/>
+  <outline>
+    <contour>
+      <point x="118" y="717" type="line"/>
+      <point x="120" y="459" type="line"/>
+      <point x="162" y="459" type="line"/>
+      <point x="160" y="717" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>xyz.fontra.glyph.source.customData</key>
+      <dict>
+        <key>xyz.dg4.stroke</key>
+        <dict>
+          <key>defaults</key>
+          <dict>
+            <key>width</key>
+            <integer>42</integer>
+          </dict>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -208,6 +208,8 @@
     <string>Z_dotaccent.glif</string>
     <key>a</key>
     <string>a.glif</string>
+    <key>aShortTwigAr-runic</key>
+    <string>aS_hortT_wigA_r-runic.glif</string>
     <key>aacute</key>
     <string>aacute.glif</string>
     <key>abreve</key>
@@ -452,6 +454,8 @@
     <string>nacute.glif</string>
     <key>naudNNaudizNyd-runic</key>
     <string>naudN_N_audizN_yd-runic.glif</string>
+    <key>naudNShortTwig-runic</key>
+    <string>naudN_S_hortT_wig-runic.glif</string>
     <key>ncaron</key>
     <string>ncaron.glif</string>
     <key>ncommaaccent</key>
@@ -544,6 +548,8 @@
     <string>ringcomb.glif</string>
     <key>s</key>
     <string>s.glif</string>
+    <key>sShortTwigSol-runic</key>
+    <string>sS_hortT_wigS_ol-runic.glif</string>
     <key>sacute</key>
     <string>sacute.glif</string>
     <key>scaron</key>
@@ -568,6 +574,8 @@
     <string>space.glif</string>
     <key>t</key>
     <string>t.glif</string>
+    <key>tShortTwigTyr-runic</key>
+    <string>tS_hortT_wigT_yr-runic.glif</string>
     <key>tcaron</key>
     <string>tcaron.glif</string>
     <key>tcommaaccent</key>
