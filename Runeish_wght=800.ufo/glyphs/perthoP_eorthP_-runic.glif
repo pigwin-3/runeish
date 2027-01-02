@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="perthoPeorthP-runic" format="2">
+  <advance width="500"/>
+  <unicode hex="16C8"/>
+  <outline>
+    <contour>
+      <point x="413" y="705" type="line"/>
+      <point x="303" y="626" type="line"/>
+      <point x="80" y="721" type="line"/>
+      <point x="80" y="12" type="line"/>
+      <point x="304" y="90" type="line"/>
+      <point x="413" y="17" type="line"/>
+      <point x="456" y="117" type="line"/>
+      <point x="320" y="222" type="line"/>
+      <point x="200" y="180" type="line"/>
+      <point x="200" y="539" type="line"/>
+      <point x="319" y="488" type="line"/>
+      <point x="460" y="609" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>xyz.fontra.glyph.source.customData</key>
+      <dict>
+        <key>xyz.dg4.stroke</key>
+        <dict>
+          <key>defaults</key>
+          <dict>
+            <key>width</key>
+            <integer>120</integer>
+          </dict>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>
