@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hagallHShortTwig-runic" format="2">
+  <advance width="300"/>
+  <unicode hex="16BD"/>
+  <outline>
+    <contour>
+      <point x="155" y="448" type="line"/>
+      <point x="101" y="428" type="line"/>
+      <point x="82" y="364" type="line"/>
+      <point x="113" y="307" type="line"/>
+      <point x="160" y="285" type="line"/>
+      <point x="210" y="305" type="line"/>
+      <point x="233" y="364" type="line"/>
+      <point x="213" y="425" type="line"/>
+    </contour>
+    <contour>
+      <point x="132" y="713" type="line"/>
+      <point x="140" y="3" type="line"/>
+      <point x="182" y="3" type="line"/>
+      <point x="174" y="713" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>xyz.fontra.glyph.source.customData</key>
+      <dict>
+        <key>xyz.dg4.stroke</key>
+        <dict>
+          <key>defaults</key>
+          <dict>
+            <key>width</key>
+            <integer>42</integer>
+          </dict>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>
