@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="othalanEthelO-runic" format="2">
+  <advance width="550"/>
+  <unicode hex="16DF"/>
+  <outline>
+    <contour>
+      <point x="86" y="-4" type="move"/>
+      <point x="498" y="449" type="line"/>
+      <point x="292" y="687" type="line"/>
+      <point x="79" y="470" type="line"/>
+      <point x="487" y="2" type="line"/>
+    </contour>
+  </outline>
+</glyph>

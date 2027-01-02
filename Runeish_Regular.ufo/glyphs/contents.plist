@@ -320,6 +320,8 @@
     <string>commaaccentcomb.glif</string>
     <key>d</key>
     <string>d.glif</string>
+    <key>dagazDaegD-runic</key>
+    <string>dagazD_aegD_-runic.glif</string>
     <key>dcaron</key>
     <string>dcaron.glif</string>
     <key>dcroat</key>
@@ -524,6 +526,8 @@
     <string>one.glif</string>
     <key>oslash</key>
     <string>oslash.glif</string>
+    <key>othalanEthelO-runic</key>
+    <string>othalanE_thelO_-runic.glif</string>
     <key>otilde</key>
     <string>otilde.glif</string>
     <key>p</key>

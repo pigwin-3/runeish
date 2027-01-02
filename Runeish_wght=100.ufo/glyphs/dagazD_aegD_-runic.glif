@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dagazDaegD-runic" format="2">
+  <advance width="575"/>
+  <unicode hex="16DE"/>
+  <outline>
+    <contour>
+      <point x="155" y="118" type="line"/>
+      <point x="159" y="598" type="line"/>
+      <point x="551" y="5" type="line"/>
+      <point x="551" y="51" type="line"/>
+      <point x="554" y="716" type="line"/>
+      <point x="514" y="671" type="line"/>
+    </contour>
+    <contour>
+      <point x="113" y="0" type="line"/>
+      <point x="152" y="35" type="line"/>
+      <point x="511" y="589" type="line"/>
+      <point x="509" y="123" type="line"/>
+      <point x="118" y="727" type="line"/>
+      <point x="117" y="670" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>xyz.fontra.glyph.source.customData</key>
+      <dict>
+        <key>xyz.dg4.stroke</key>
+        <dict>
+          <key>defaults</key>
+          <dict>
+            <key>width</key>
+            <integer>42</integer>
+          </dict>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>
