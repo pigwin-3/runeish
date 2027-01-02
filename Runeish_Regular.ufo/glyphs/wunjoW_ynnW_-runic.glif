@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="wunjoWynnW-runic" format="2">
+  <advance width="470"/>
+  <unicode hex="16B9"/>
+  <outline>
+    <contour>
+      <point x="140" y="2" type="move"/>
+      <point x="131" y="712" type="line"/>
+      <point x="393" y="480" type="line"/>
+      <point x="137" y="236" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>xyz.fontra.glyph.source.customData</key>
+      <dict>
+        <key>xyz.dg4.stroke</key>
+        <dict>
+          <key>defaults</key>
+          <dict>
+            <key>cap</key>
+            <string>butt</string>
+            <key>width</key>
+            <integer>69</integer>
+          </dict>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>
