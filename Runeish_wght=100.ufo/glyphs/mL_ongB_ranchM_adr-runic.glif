@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="mLongBranchMadr-runic" format="2">
+  <advance width="650"/>
+  <unicode hex="16D8"/>
+  <outline>
+    <contour>
+      <point x="326" y="713" type="move"/>
+      <point x="329" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="55" y="712" type="move"/>
+      <point x="79" y="640" type="line"/>
+      <point x="127" y="554" type="line"/>
+      <point x="214" y="494" type="line"/>
+      <point x="401" y="482" type="line"/>
+      <point x="510" y="539" type="line"/>
+      <point x="568" y="619" type="line"/>
+      <point x="598" y="712" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>xyz.fontra.glyph.source.customData</key>
+      <dict>
+        <key>xyz.dg4.stroke</key>
+        <dict>
+          <key>defaults</key>
+          <dict>
+            <key>width</key>
+            <integer>42</integer>
+          </dict>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>
