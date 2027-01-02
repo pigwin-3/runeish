@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="naudNNaudizNyd-runic" format="2">
+  <advance width="500"/>
+  <unicode hex="16BE"/>
+  <outline>
+    <contour>
+      <point x="195" y="715" type="line"/>
+      <point x="194" y="2" type="line"/>
+      <point x="314" y="2" type="line"/>
+      <point x="315" y="715" type="line"/>
+    </contour>
+    <contour>
+      <point x="34" y="436" type="line"/>
+      <point x="427" y="203" type="line"/>
+      <point x="477" y="289" type="line"/>
+      <point x="84" y="522" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>xyz.fontra.glyph.source.customData</key>
+      <dict>
+        <key>xyz.dg4.stroke</key>
+        <dict>
+          <key>defaults</key>
+          <dict>
+            <key>width</key>
+            <integer>120</integer>
+          </dict>
+          <key>points</key>
+          <dict>
+            <key>W4ShVhJ2tV</key>
+            <dict>
+              <key>width</key>
+              <integer>99</integer>
+            </dict>
+            <key>pLEvxJJ0LS</key>
+            <dict>
+              <key>width</key>
+              <integer>99</integer>
+            </dict>
+          </dict>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>
