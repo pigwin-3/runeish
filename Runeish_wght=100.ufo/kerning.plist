@@ -677,6 +677,11 @@
       <key>public.kern2.t</key>
       <integer>0</integer>
     </dict>
+    <key>mLongBranchMadr-runic</key>
+    <dict>
+      <key>yrLongBranch-runic</key>
+      <integer>-123</integer>
+    </dict>
     <key>ntilde</key>
     <dict>
       <key>public.kern2.e</key>
@@ -1931,6 +1936,11 @@
       <integer>-20</integer>
       <key>public.kern2.o</key>
       <integer>-24</integer>
+    </dict>
+    <key>yrLongBranch-runic</key>
+    <dict>
+      <key>mLongBranchMadr-runic</key>
+      <integer>-123</integer>
     </dict>
   </dict>
 </plist>
