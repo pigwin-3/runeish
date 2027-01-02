@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="geboGyfuG-runic" format="2">
+  <advance width="564"/>
+  <unicode hex="16B7"/>
+  <outline>
+    <contour>
+      <point x="481" y="718" type="line"/>
+      <point x="15" y="25" type="line"/>
+      <point x="143" y="0" type="line"/>
+      <point x="609" y="693" type="line"/>
+    </contour>
+    <contour>
+      <point x="17" y="688" type="line"/>
+      <point x="488" y="-1" type="line"/>
+      <point x="617" y="24" type="line"/>
+      <point x="146" y="713" type="line"/>
+    </contour>
+  </outline>
+</glyph>
