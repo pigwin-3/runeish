@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="bjarkanBshortTwig-runic" format="2">
+  <advance width="500"/>
+  <unicode hex="16D3"/>
+  <outline>
+    <contour>
+      <point x="78" y="-1" type="line"/>
+      <point x="82" y="714" type="line"/>
+      <point x="202" y="714" type="line"/>
+      <point x="198" y="-1" type="line"/>
+    </contour>
+    <contour>
+      <point x="367" y="332" type="line"/>
+      <point x="169" y="225" type="line"/>
+      <point x="111" y="331" type="line"/>
+      <point x="320" y="438" type="line"/>
+    </contour>
+    <contour>
+      <point x="367" y="510" type="line"/>
+      <point x="169" y="403" type="line"/>
+      <point x="111" y="509" type="line"/>
+      <point x="320" y="616" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -276,6 +276,8 @@
     <string>bar.glif</string>
     <key>berkananBeorcBjarkanB-runic</key>
     <string>berkananB_eorcB_jarkanB_-runic.glif</string>
+    <key>bjarkanBshortTwig-runic</key>
+    <string>bjarkanB_shortT_wig-runic.glif</string>
     <key>braceleft</key>
     <string>braceleft.glif</string>
     <key>braceright</key>
@@ -490,6 +492,8 @@
     <string>m.glif</string>
     <key>mLongBranchMadr-runic</key>
     <string>mL_ongB_ranchM_adr-runic.glif</string>
+    <key>mShortTwigMadr-runic</key>
+    <string>mS_hortT_wigM_adr-runic.glif</string>
     <key>macron</key>
     <string>macron.glif</string>
     <key>macroncomb</key>
@@ -702,6 +706,8 @@
     <string>ygrave.glif</string>
     <key>yrLongBranch-runic</key>
     <string>yrL_ongB_ranch-runic.glif</string>
+    <key>yrShortTwig-runic</key>
+    <string>yrS_hortT_wig-runic.glif</string>
     <key>z</key>
     <string>z.glif</string>
     <key>zacute</key>

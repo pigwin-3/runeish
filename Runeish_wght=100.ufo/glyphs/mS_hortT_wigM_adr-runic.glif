@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="mShortTwigMadr-runic" format="2">
+  <advance width="500"/>
+  <unicode hex="16D9"/>
+  <outline>
+    <contour>
+      <point x="155" y="723" type="line"/>
+      <point x="101" y="703" type="line"/>
+      <point x="82" y="639" type="line"/>
+      <point x="113" y="582" type="line"/>
+      <point x="160" y="560" type="line"/>
+      <point x="210" y="580" type="line"/>
+      <point x="233" y="639" type="line"/>
+      <point x="213" y="700" type="line"/>
+    </contour>
+    <contour>
+      <point x="132" y="701" type="line"/>
+      <point x="140" y="3" type="line"/>
+      <point x="182" y="3" type="line"/>
+      <point x="174" y="701" type="line"/>
+    </contour>
+  </outline>
+</glyph>

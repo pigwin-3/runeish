@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="yrShortTwig-runic" format="2">
+  <advance width="230"/>
+  <unicode hex="16E7"/>
+  <outline>
+    <component base="sShortTwigSol-runic" yScale="-1" yOffset="720"/>
+  </outline>
+</glyph>
