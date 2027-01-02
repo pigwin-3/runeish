@@ -426,6 +426,8 @@
     <string>macron.glif</string>
     <key>macroncomb</key>
     <string>macroncomb.glif</string>
+    <key>mannazManM-runic</key>
+    <string>mannazM_anM_-runic.glif</string>
     <key>minus</key>
     <string>minus.glif</string>
     <key>multiply</key>

@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="mannazManM-runic" format="2">
+  <advance width="634"/>
+  <unicode hex="16D7"/>
+  <outline>
+    <contour>
+      <point x="197" y="2" type="line"/>
+      <point x="201" y="539" type="line"/>
+      <point x="501" y="255" type="line"/>
+      <point x="583" y="341" type="line"/>
+      <point x="83" y="817" type="line"/>
+      <point x="77" y="2" type="line"/>
+    </contour>
+    <contour>
+      <point x="602" y="2" type="line"/>
+      <point x="596" y="817" type="line"/>
+      <point x="96" y="341" type="line"/>
+      <point x="178" y="255" type="line"/>
+      <point x="478" y="539" type="line"/>
+      <point x="482" y="2" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>xyz.fontra.glyph.source.customData</key>
+      <dict>
+        <key>xyz.dg4.stroke</key>
+        <dict>
+          <key>defaults</key>
+          <dict>
+            <key>width</key>
+            <integer>120</integer>
+          </dict>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>
