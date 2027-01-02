@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="jeranJ-runic" format="2">
+  <advance width="450"/>
+  <unicode hex="16C3"/>
+  <outline>
+    <component base="kauna-runic" xScale="0.9402307104063189" xOffset="11" yOffset="167"/>
+    <component base="kauna-runic" xScale="-0.9402144668531675" xyScale="0.005526763174360158" yxScale="-0.005878092592797546" yScale="-0.9999827238645028" xOffset="494" yOffset="798"/>
+  </outline>
+</glyph>
