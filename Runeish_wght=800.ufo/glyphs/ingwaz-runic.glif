@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ingwaz-runic" format="2">
+  <advance width="530"/>
+  <unicode hex="16DC"/>
+  <outline>
+    <contour>
+      <point x="107" y="388" type="line" identifier="JkbDVguShe"/>
+      <point x="260" y="532" type="line" identifier="JC8XW4Lg0J"/>
+      <point x="425" y="382" type="line" identifier="h16WEAUTA9"/>
+      <point x="262" y="219" type="line" identifier="lAzsatzO2Q"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>xyz.fontra.glyph.source.customData</key>
+      <dict>
+        <key>xyz.dg4.stroke</key>
+        <dict>
+          <key>defaults</key>
+          <dict>
+            <key>width</key>
+            <integer>120</integer>
+          </dict>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

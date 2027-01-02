@@ -442,6 +442,8 @@
     <string>igrave.glif</string>
     <key>imacron</key>
     <string>imacron.glif</string>
+    <key>ingwaz-runic</key>
+    <string>ingwaz-runic.glif</string>
     <key>iogonek</key>
     <string>iogonek.glif</string>
     <key>isazIsIssI-runic</key>
@@ -464,6 +466,8 @@
     <string>l.glif</string>
     <key>lacute</key>
     <string>lacute.glif</string>
+    <key>laukazLaguLogrL-runic</key>
+    <string>laukazL_aguL_ogrL_-runic.glif</string>
     <key>lcaron</key>
     <string>lcaron.glif</string>
     <key>lcommaaccent</key>
