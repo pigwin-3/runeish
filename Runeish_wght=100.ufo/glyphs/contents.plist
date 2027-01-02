@@ -420,6 +420,8 @@
     <string>jeranJ_-runic.glif</string>
     <key>k</key>
     <string>k.glif</string>
+    <key>kaunK-runic</key>
+    <string>kaunK_-runic.glif</string>
     <key>kauna-runic</key>
     <string>kauna-runic.glif</string>
     <key>kcommaaccent</key>
@@ -484,6 +486,8 @@
     <string>one.glif</string>
     <key>oslash</key>
     <string>oslash.glif</string>
+    <key>ossOLongBranch-runic</key>
+    <string>ossO_L_ongB_ranch-runic.glif</string>
     <key>othalanEthelO-runic</key>
     <string>othalanE_thelO_-runic.glif</string>
     <key>otilde</key>

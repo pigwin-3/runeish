@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ossOLongBranch-runic" format="2">
+  <advance width="500"/>
+  <unicode hex="16AC"/>
+  <outline>
+    <contour>
+      <point x="234" y="715" type="line"/>
+      <point x="233" y="2" type="line"/>
+      <point x="275" y="2" type="line"/>
+      <point x="276" y="715" type="line"/>
+    </contour>
+    <contour>
+      <point x="49" y="391" type="line"/>
+      <point x="442" y="158" type="line"/>
+      <point x="462" y="192" type="line"/>
+      <point x="69" y="425" type="line"/>
+    </contour>
+    <contour>
+      <point x="49" y="552" type="line"/>
+      <point x="442" y="319" type="line"/>
+      <point x="462" y="353" type="line"/>
+      <point x="69" y="586" type="line"/>
+    </contour>
+  </outline>
+</glyph>
