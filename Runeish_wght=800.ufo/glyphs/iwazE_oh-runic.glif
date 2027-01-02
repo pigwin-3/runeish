@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="iwazEoh-runic" format="2">
+  <advance width="500"/>
+  <unicode hex="16C7"/>
+  <outline>
+    <contour>
+      <point x="28" y="136" type="line"/>
+      <point x="309" y="-15" type="line"/>
+      <point x="313" y="553" type="line"/>
+      <point x="419" y="496" type="line"/>
+      <point x="475" y="602" type="line"/>
+      <point x="195" y="753" type="line"/>
+      <point x="191" y="185" type="line"/>
+      <point x="84" y="242" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>xyz.fontra.glyph.source.customData</key>
+      <dict>
+        <key>xyz.dg4.stroke</key>
+        <dict>
+          <key>defaults</key>
+          <dict>
+            <key>width</key>
+            <integer>120</integer>
+          </dict>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>
