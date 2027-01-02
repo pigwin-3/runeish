@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="haglazH-runic" format="2">
+  <advance width="620"/>
+  <unicode hex="16BA"/>
+  <outline>
+    <contour>
+      <point x="78" y="716" type="line"/>
+      <point x="69" y="0" type="line"/>
+      <point x="189" y="-2" type="line"/>
+      <point x="198" y="714" type="line"/>
+    </contour>
+    <contour>
+      <point x="468" y="709" type="line"/>
+      <point x="479" y="2" type="line"/>
+      <point x="599" y="4" type="line"/>
+      <point x="588" y="711" type="line"/>
+    </contour>
+    <contour>
+      <point x="113" y="442" type="line"/>
+      <point x="500" y="212" type="line"/>
+      <point x="562" y="316" type="line"/>
+      <point x="175" y="546" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>xyz.fontra.glyph.source.customData</key>
+      <dict>
+        <key>xyz.dg4.stroke</key>
+        <dict>
+          <key>defaults</key>
+          <dict>
+            <key>width</key>
+            <integer>120</integer>
+          </dict>
+        </dict>
+      </dict>
+    </dict>
+  </lib>
+</glyph>
