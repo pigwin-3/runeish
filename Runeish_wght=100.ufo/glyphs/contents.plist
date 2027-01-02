@@ -638,6 +638,8 @@
     <string>ydieresis.glif</string>
     <key>ygrave</key>
     <string>ygrave.glif</string>
+    <key>yrLongBranch-runic</key>
+    <string>yrL_ongB_ranch-runic.glif</string>
     <key>z</key>
     <string>z.glif</string>
     <key>zacute</key>
